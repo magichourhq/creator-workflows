@@ -1,0 +1,46 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,44,&H00F3F0DF,&H00F3F0DF,&H00201610,&H90000000,-1,0,0,0,100,100,0,0,1,2,1,2,52,52,400,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.46,Default,,0,0,0,,{\c&H00B7D97E&}Welcome{\r} to the Creator
+Dialogue: 0,0:00:00.46,0:00:00.88,Default,,0,0,0,,Welcome {\c&H00B7D97E&}to{\r} the Creator
+Dialogue: 0,0:00:00.88,0:00:01.04,Default,,0,0,0,,Welcome to {\c&H00B7D97E&}the{\r} Creator
+Dialogue: 0,0:00:01.04,0:00:01.42,Default,,0,0,0,,Welcome to the {\c&H00B7D97E&}Creator{\r}
+Dialogue: 0,0:00:01.42,0:00:02.02,Default,,0,0,0,,{\c&H00B7D97E&}Workshop.{\r}
+Dialogue: 0,0:00:02.90,0:00:02.94,Default,,0,0,0,,{\c&H00B7D97E&}Start{\r} with one image.
+Dialogue: 0,0:00:02.94,0:00:03.24,Default,,0,0,0,,Start {\c&H00B7D97E&}with{\r} one image.
+Dialogue: 0,0:00:03.24,0:00:03.50,Default,,0,0,0,,Start with {\c&H00B7D97E&}one{\r} image.
+Dialogue: 0,0:00:03.50,0:00:04.02,Default,,0,0,0,,Start with one {\c&H00B7D97E&}image.{\r}
+Dialogue: 0,0:00:04.50,0:00:04.56,Default,,0,0,0,,{\c&H00B7D97E&}Make{\r} a clean cut
+Dialogue: 0,0:00:04.56,0:00:04.80,Default,,0,0,0,,Make {\c&H00B7D97E&}a{\r} clean cut
+Dialogue: 0,0:00:04.80,0:00:05.08,Default,,0,0,0,,Make a {\c&H00B7D97E&}clean{\r} cut
+Dialogue: 0,0:00:05.08,0:00:05.36,Default,,0,0,0,,Make a clean {\c&H00B7D97E&}cut{\r}
+Dialogue: 0,0:00:05.36,0:00:05.84,Default,,0,0,0,,{\c&H00B7D97E&}out,{\r} choose a new
+Dialogue: 0,0:00:05.84,0:00:05.86,Default,,0,0,0,,out, choose a new
+Dialogue: 0,0:00:05.86,0:00:06.16,Default,,0,0,0,,out, {\c&H00B7D97E&}choose{\r} a new
+Dialogue: 0,0:00:06.16,0:00:06.32,Default,,0,0,0,,out, choose {\c&H00B7D97E&}a{\r} new
+Dialogue: 0,0:00:06.32,0:00:06.54,Default,,0,0,0,,out, choose a {\c&H00B7D97E&}new{\r}
+Dialogue: 0,0:00:06.54,0:00:07.06,Default,,0,0,0,,{\c&H00B7D97E&}background{\r} and export a
+Dialogue: 0,0:00:07.06,0:00:07.70,Default,,0,0,0,,background {\c&H00B7D97E&}and{\r} export a
+Dialogue: 0,0:00:07.70,0:00:08.04,Default,,0,0,0,,background and {\c&H00B7D97E&}export{\r} a
+Dialogue: 0,0:00:08.04,0:00:08.34,Default,,0,0,0,,background and export {\c&H00B7D97E&}a{\r}
+Dialogue: 0,0:00:08.34,0:00:08.66,Default,,0,0,0,,{\c&H00B7D97E&}short{\r} video. Keep your
+Dialogue: 0,0:00:08.66,0:00:09.10,Default,,0,0,0,,short {\c&H00B7D97E&}video.{\r} Keep your
+Dialogue: 0,0:00:09.10,0:00:09.66,Default,,0,0,0,,short video. Keep your
+Dialogue: 0,0:00:09.66,0:00:09.98,Default,,0,0,0,,short video. {\c&H00B7D97E&}Keep{\r} your
+Dialogue: 0,0:00:09.98,0:00:10.22,Default,,0,0,0,,short video. Keep {\c&H00B7D97E&}your{\r}
+Dialogue: 0,0:00:10.22,0:00:10.64,Default,,0,0,0,,{\c&H00B7D97E&}original{\r} files and
+Dialogue: 0,0:00:10.64,0:00:11.16,Default,,0,0,0,,original {\c&H00B7D97E&}files{\r} and
+Dialogue: 0,0:00:11.16,0:00:11.66,Default,,0,0,0,,original files {\c&H00B7D97E&}and{\r}
+Dialogue: 0,0:00:11.66,0:00:11.96,Default,,0,0,0,,{\c&H00B7D97E&}compare{\r} every result.
+Dialogue: 0,0:00:11.96,0:00:12.42,Default,,0,0,0,,compare {\c&H00B7D97E&}every{\r} result.
+Dialogue: 0,0:00:12.42,0:00:12.80,Default,,0,0,0,,compare every {\c&H00B7D97E&}result.{\r}

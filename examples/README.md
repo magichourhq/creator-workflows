@@ -2,6 +2,30 @@
 
 These files came from actual CPU notebook runs. Original drawings, synthesized audio, and a public-domain object photo keep the inputs shareable. The receipts describe local runs, not fresh hosted Colab execution or broad quality benchmarks. [Media credits](CREDITS.md) · [Validation details](../docs/validation.md).
 
+## Voiceover to narrated reel
+
+[Kokoro voiceover WAV](kokoro-voiceover.wav) · [Original script](kokoro-script.txt) · [Actual Whisper transcript](kokoro-transcript.txt) · [Captioned waveform MP4](narrated-reel-demo.mp4) · [Editable ASS](narrated-reel.ass).
+
+The [narrated-reel kit](../kits/narrated-reel/README.md) connects Notebooks 17 → 05 → 20 → 21. Actual CPU speech synthesis, transcription, and video rendering ran on the same short original script. The voice is the model's supplied `af_heart`, not a clone or captured speaker. This is one synthetic English example, not a naturalness or accuracy benchmark.
+
+| Waveform from the eSpeak demo | Complete Kokoro narration handoff |
+| --- | --- |
+| [![Waveform video poster](audiogram-poster.jpg)](audiogram-demo.mp4) | [![Captioned waveform video poster](narrated-reel-poster.jpg)](narrated-reel-demo.mp4) |
+
+Standalone [word-highlight example MP4](word-captions-demo.mp4) · [ASS file](word-captions.ass) · [actual timing JSON](narration-words.json). The small-model timings remain estimates; edit them before publication.
+
+## Masked object removal
+
+![Source, exact edit mask, and actual CPU LaMa result](object-removal-demo.png)
+
+[Notebook 18](../notebooks/18_lama_object_removal_cpu.ipynb). [Original source](object-removal-source.png) · [white-edit mask](object-removal-mask.png) · [repaired PNG](object-removal-result.png). The fixed-512 model generates the selected area; pixels outside the exported mask are copied from the RGB source. Look for invented structure and residual shadows.
+
+## Transparent motion frames
+
+![Three actual sampled frames, predicted masks, and composites](video-cutout-demo.png)
+
+[Notebook 19](../notebooks/19_video_cutout_cpu.ipynb) · [sequence ZIP](cutout-sequence-demo.zip) · [composite MP4](video-cutout-demo.mp4) · [motion-cutout kit](../kits/motion-cutout/README.md). Eighteen frames at 6 FPS, 3 seconds. RGBA PNGs carry alpha; the preview MP4 does not. Masks are predicted per frame, with no tracking or temporal-consistency guarantee.
+
 ## Background removal
 
 ![Photo, U²-NetP mask, and composite](apple-removal-demo.png)

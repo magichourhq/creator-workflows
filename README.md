@@ -4,9 +4,9 @@
 
 Colab notebooks and ComfyUI graphs for images, video, audio, and the work between generations: references, masks, captions, color, crops, loops, and delivery.
 
-**16 notebooks · 28 ComfyUI graphs · 4 starter kits · 13 locally executed CPU notebook demos**
+**21 notebooks · 34 ComfyUI graphs · 6 starter kits · 18 locally executed CPU notebook demos**
 
-No Magic Hour account or API key. Model downloads and compute are separate. Original notebook wrappers and guides are MIT; 27 graphs are credited Comfy Org examples and one has original product-compositing wiring. [Credits](NOTICE.md) · [What actually ran](docs/validation.md).
+No Magic Hour account or API key. Model downloads and compute are separate. Original notebook wrappers and guides are MIT; 33 graphs are credited Comfy Org examples and one has original product-compositing wiring. [Credits](NOTICE.md) · [What actually ran](docs/validation.md).
 
 **[Start here](START_HERE.md)** · **[Starter kits](#build-a-complete-project)** · **[Output gallery](examples/README.md)** · **[Full catalog](docs/catalog.json)**
 
@@ -14,6 +14,11 @@ No Magic Hour account or API key. Model downloads and compute are separate. Orig
 
 | Make this | Open in Colab | Files you keep |
 | --- | --- | --- |
+| A voiceover from your script | [17 Kokoro voiceover](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/17_kokoro_voiceover_cpu.ipynb) | 24 kHz WAV, script, model/settings manifest |
+| Remove a masked object | [18 LaMa repair](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/18_lama_object_removal_cpu.ipynb) | Repaired image, exact mask, source comparison |
+| Transparent frames from a short clip | [19 Video cutout](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/19_video_cutout_cpu.ipynb) | RGBA/mask PNG sequences, composite preview |
+| A vertical waveform video | [20 Audiogram](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/20_audiogram_video.ipynb) | MP4, poster, editable background artwork |
+| Animated word highlights | [21 Word captions](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/21_word_highlight_captions.ipynb) | Editable ASS, timing JSON, captioned MP4 |
 | Clean subject cutout | [09 Background removal](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/09_background_removal_cpu.ipynb) | Mask, transparent PNG, white composite |
 | Editable captions | [05 Whisper](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/05_whisper_subtitles.ipynb) | SRT, VTT, TXT, TSV, word/segment JSON |
 | Larger image with a baseline comparison | [15 Real-ESRGAN](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/15_image_upscale_cpu.ipynb) | 4× PNG, Lanczos baseline, model recipe |
@@ -28,9 +33,15 @@ No Magic Hour account or API key. Model downloads and compute are separate. Orig
 | Audio-reactive still montage | [07 Montage](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/07_audio_reactive_montage.ipynb) | MP4, cut times, poster |
 | Sharing / delivery package | [02 Delivery](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/02_video_delivery_pack.ipynb) | Captioned MP4, poster, GIF, ZIP |
 
-Run the built-in demo first, then use your own input. The model paths above include actual CPU inference receipts for transcription, segmentation, depth, and upscaling. Hosted Colab buttons and fresh-machine installs are separate checks. [Hardware and downloads](docs/hardware.md).
+Run the built-in demo first, then use your own input. The model paths above include actual CPU inference receipts for speech synthesis, transcription, segmentation, inpainting, depth, and upscaling. Hosted Colab buttons and fresh-machine installs are separate checks. [Hardware and downloads](docs/hardware.md).
 
 ## See the output
+
+LaMa removes a masked vase and its shadow from an original drawing. The repair is generated; compare edges and invented structure.
+
+![Source, edit mask, and actual CPU LaMa repair](examples/object-removal-demo.png)
+
+[Make a narrated reel](kits/narrated-reel/README.md): script → Kokoro WAV → Whisper word times → waveform video → editable animated captions. That complete CPU handoff ran locally. [Watch the actual result](examples/narrated-reel-demo.mp4) · [Get the voiceover](examples/kokoro-voiceover.wav).
 
 Actual U²-NetP inference: source photograph → predicted mask → white-background composite.
 
@@ -48,6 +59,8 @@ Upscaling can invent texture and change small details. Compare with the source a
 
 | Starter kit | Follow the files from input to output |
 | --- | --- |
+| [Narrated reel](kits/narrated-reel/README.md) | Script → voiceover → word timing → waveform video → animated captions |
+| [Motion cutout](kits/motion-cutout/README.md) | Short clip → transparent PNG sequence → editable masks → new background |
 | [Product studio](kits/product-studio/README.md) | Photo → cutout → background composite → social crops; optional relighting |
 | [Captioned dialogue](kits/captioned-dialogue/README.md) | Narration → corrected captions → measured audio cleanup → delivery pack |
 | [Shot lab](kits/shot-lab/README.md) | Video → shot references → storyboard → loop or generated transition |
@@ -61,9 +74,9 @@ Each kit names its inputs, exports, handoff files, and checks. [Six additional p
 
 | Task | Graphs |
 | --- | --- |
-| Generate images | [FLUX.1 Schnell](workflows/comfyui/flux_schnell_full_text_to_image.json) · [FLUX.2 Klein 4B](workflows/comfyui/image_flux2_klein_text_to_image.json) · [Qwen Image](workflows/comfyui/image_qwen_image.json) |
-| Edit with references | [Qwen Edit](workflows/comfyui/image_qwen_image_edit_2511.json) · [FLUX.2 Klein edit](workflows/comfyui/image_flux2_klein_image_edit_4b_distilled.json) |
-| Edit a region or keep a control map | [Qwen InstantX inpaint](workflows/comfyui/image_qwen_image_instantx_inpainting_controlnet.json) · [Qwen Union control](workflows/comfyui/image_qwen_image_union_control_lora.json) |
+| Generate images | [Z-Image Turbo](workflows/comfyui/image_z_image_turbo.json) · [LongCat](workflows/comfyui/image_longcat_text_to_image.json) · [Chroma](workflows/comfyui/image_chroma_text_to_image.json) · [Ovis](workflows/comfyui/image_ovis_text_to_image.json) · [FLUX.1 Schnell](workflows/comfyui/flux_schnell_full_text_to_image.json) · [FLUX.2 Klein 4B](workflows/comfyui/image_flux2_klein_text_to_image.json) · [Qwen Image](workflows/comfyui/image_qwen_image.json) |
+| Edit with references | [LongCat edit](workflows/comfyui/image_longcat_image_edit.json) · [Qwen Edit](workflows/comfyui/image_qwen_image_edit_2511.json) · [FLUX.2 Klein edit](workflows/comfyui/image_flux2_klein_image_edit_4b_distilled.json) |
+| Edit a region or keep a control map | [Z-Image Union edges](workflows/comfyui/image_z_image_turbo_fun_union_controlnet.json) · [Qwen InstantX inpaint](workflows/comfyui/image_qwen_image_instantx_inpainting_controlnet.json) · [Qwen Union control](workflows/comfyui/image_qwen_image_union_control_lora.json) |
 | Change angle, light, or layers | [Multi-angle](workflows/comfyui/template_qwen_multiangle.app.json) · [Relight](workflows/comfyui/image_qwen_image_edit_2509_relight.json) · [Layers](workflows/comfyui/image_qwen_image_layered.json) |
 | Animate an image or connect endpoints | [Wan 2.2 5B](workflows/comfyui/video_wan2_2_5B_ti2v.json) · [Wan first/last](workflows/comfyui/video_wan2_2_14B_flf2v.json) · [Wan Fun start/end](workflows/comfyui/video_wan2_2_5B_fun_inpaint.json) |
 | Control / restyle / expand video | [Wan Fun control](workflows/comfyui/video_wan2_2_5B_fun_control.json) · [VACE video-to-video](workflows/comfyui/video_wan_vace_14B_v2v.json) · [VACE reference](workflows/comfyui/video_wan_vace_14B_ref2v.json) · [VACE outpaint](workflows/comfyui/video_wan_vace_outpainting.json) |

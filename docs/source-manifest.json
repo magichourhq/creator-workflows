@@ -245,6 +245,60 @@
       "changes": "Model download URLs pinned to the recorded public repository revisions; JSON formatting normalized.",
       "local_sha256": "9f4227a639f0030f91c6a23e5a3bc5a8db56633573b3cdbc04fd6da5999158fb",
       "added_date": "2026-12-02 America/Los_Angeles"
+    },
+    {
+      "file": "workflows/comfyui/image_chroma_text_to_image.json",
+      "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/image_chroma_text_to_image.json",
+      "upstream_git_blob": "2f33287b575671f05dbdae26aec39099814d164e",
+      "license": "MIT",
+      "changes": "Model metadata URLs and matching prose links pinned to recorded public revisions; JSON formatting normalized. Graph wiring and sampling settings unchanged.",
+      "local_sha256": "8e05e993c49c00689c920b08a9b61e1758a2d2828b77b282213bcd15a5160408",
+      "added_date": "2026-12-02 America/Los_Angeles"
+    },
+    {
+      "file": "workflows/comfyui/image_longcat_image_edit.json",
+      "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/image_longcat_image_edit.json",
+      "upstream_git_blob": "707835c5a28f483c1cdfab2f5923ee80338a42eb",
+      "license": "MIT",
+      "changes": "Model metadata URLs and matching prose links pinned to recorded public revisions; JSON formatting normalized. Graph wiring and sampling settings unchanged. LongCat edit diffusion download replaced by the byte-identical Comfy Org repack; source LFS hashes compared.",
+      "local_sha256": "0fadc8f389f3b2f45a631066d75c6ed362a06948b34f7515363d45392071feda",
+      "added_date": "2026-12-02 America/Los_Angeles"
+    },
+    {
+      "file": "workflows/comfyui/image_longcat_text_to_image.json",
+      "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/image_longcat_text_to_image.json",
+      "upstream_git_blob": "607952d358f943ca1a8d048b5059f920cf1956fa",
+      "license": "MIT",
+      "changes": "Model metadata URLs and matching prose links pinned to recorded public revisions; JSON formatting normalized. Graph wiring and sampling settings unchanged. Shared encoder download replaced by the byte-identical Qwen-Image repack; source LFS hashes compared.",
+      "local_sha256": "af85276ab6257d037afc5e98dbcbe3fbe915dfb13019ad86e2760e65da15c158",
+      "added_date": "2026-12-02 America/Los_Angeles"
+    },
+    {
+      "file": "workflows/comfyui/image_ovis_text_to_image.json",
+      "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/image_ovis_text_to_image.json",
+      "upstream_git_blob": "f63e7b53ba9055a3e83eb6a17640da2bfebe2c52",
+      "license": "MIT",
+      "changes": "Model metadata URLs and matching prose links pinned to recorded public revisions; JSON formatting normalized. Graph wiring and sampling settings unchanged.",
+      "local_sha256": "fa0946485284e4fff710d5dd0137afe1c424e9377911e54e829a6b279a149359",
+      "added_date": "2026-12-02 America/Los_Angeles"
+    },
+    {
+      "file": "workflows/comfyui/image_z_image_turbo.json",
+      "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/image_z_image_turbo.json",
+      "upstream_git_blob": "7fcd83efa7668aadb0729c27e18962d509edee9c",
+      "license": "MIT",
+      "changes": "Model metadata URLs and matching prose links pinned to recorded public revisions; JSON formatting normalized. Graph wiring and sampling settings unchanged.",
+      "local_sha256": "839a719abba7343271fb45584ca26706f65b1f7104422aea7e6705297cf7a32d",
+      "added_date": "2026-12-02 America/Los_Angeles"
+    },
+    {
+      "file": "workflows/comfyui/image_z_image_turbo_fun_union_controlnet.json",
+      "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/image_z_image_turbo_fun_union_controlnet.json",
+      "upstream_git_blob": "577b756bb1459d1d2ad29162b2f7324aab709f70",
+      "license": "MIT",
+      "changes": "Model metadata URLs and matching prose links pinned to recorded public revisions; JSON formatting normalized. Graph wiring and sampling settings unchanged.",
+      "local_sha256": "03ae37c3920416a1d322da57f1b89caa4cb9fa85c27e4e009aecc379f7382f34",
+      "added_date": "2026-12-02 America/Los_Angeles"
     }
   ]
 }

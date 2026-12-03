@@ -34,9 +34,15 @@ Every model metadata URL is revision-pinned, and every listed binary has its pub
 | [image_flux2_klein_image_edit_4b_distilled](../workflows/comfyui/image_flux2_klein_image_edit_4b_distilled.json) | 3 | 11.60 |
 | [video_wan2_2_5B_fun_control](../workflows/comfyui/video_wan2_2_5B_fun_control.json) | 3 | 16.90 |
 | [video_wan2_2_5B_fun_inpaint](../workflows/comfyui/video_wan2_2_5B_fun_inpaint.json) | 3 | 16.90 |
+| [image_chroma_text_to_image](../workflows/comfyui/image_chroma_text_to_image.json) | 3 | 13.68 |
+| [image_longcat_image_edit](../workflows/comfyui/image_longcat_image_edit.json) | 3 | 20.73 |
+| [image_longcat_text_to_image](../workflows/comfyui/image_longcat_text_to_image.json) | 3 | 20.73 |
+| [image_ovis_text_to_image](../workflows/comfyui/image_ovis_text_to_image.json) | 3 | 18.83 |
+| [image_z_image_turbo](../workflows/comfyui/image_z_image_turbo.json) | 3 | 19.27 |
+| [image_z_image_turbo_fun_union_controlnet](../workflows/comfyui/image_z_image_turbo_fun_union_controlnet.json) | 4 | 22.16 |
 
 The mask-operations and product-composite graphs need no weights. CausVid references stay in the provenance catalog but are bypassed; their exact weight license was not established. Their inclusion in a total is not an instruction to download or enable them.
 
-For CPU model notebook downloads: U²-NetP about 5 MB, Whisper tiny.en about 78 MB including tokenizer/config, Depth Anything Small FP32 about 99 MB, Real-ESRGAN FP32 about 67 MB. These decimal MB values describe weights/files, not total installed environments.
+For CPU model notebook downloads: U²-NetP about 5 MB, Whisper tiny.en about 78 MB including tokenizer/config, Depth Anything Small FP32 about 99 MB, Real-ESRGAN FP32 about 67 MB, Kokoro quantized model plus selected voice about 93 MB, and LaMa FP32 about 208 MB. The video-cutout notebook reuses U²-NetP; audiogram/caption rendering adds no model download. These decimal MB values describe weights/files, not total installed environments.
 
 Klein text-to-image contains base/distilled alternatives. VACE examples can contain 1.3B/14B alternatives. Downloading every referenced file is unnecessary for a first run. [Start here](../START_HERE.md) · [Hardware guide](hardware.md).

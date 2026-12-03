@@ -1,4 +1,4 @@
-# Eight more generation paths
+# Generation and editing paths
 
 These are credited Comfy Org examples from the same pinned template snapshot as the rest of the collection. Their structure, node identifiers, model references, and download availability were checked. No fresh ComfyUI runtime import, GPU inference, memory-fit, timing, or output-quality claim is made. Use a short, nonprivate input and one active branch first.
 
@@ -49,5 +49,41 @@ Compare motion, subject shape, and the ending, then confirm duration/frame count
 [Graph](../workflows/comfyui/video_wan2_2_5B_fun_inpaint.json). **Input:** starting image and optional ending image, plus a prompt. **Output:** video. The upstream filename says “inpaint,” but this copied graph's `WanFunInpaintToVideo` controls are start/end image conditioning. It is not a painted spatial-mask video editor.
 
 Use geometrically compatible endpoints and inspect the full transition. It does not guarantee exact endpoint reproduction or plausible unseen motion. Use Qwen InstantX above for a separate image-region editing task.
+
+## Z-Image Turbo: text to image
+
+[Graph](../workflows/comfyui/image_z_image_turbo.json). **Input:** prompt, dimensions, and seed. **Output:** image. The supplied template uses the Z-Image Turbo diffusion model, Qwen3 4B encoder, and `ae.safetensors`. Keep the template's initial sampler settings for a first run; the word “Turbo” is not a measured speed or hardware-fit result here.
+
+The [upstream model](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo) and [Comfy Org repack](https://huggingface.co/Comfy-Org/z_image_turbo) declare Apache-2.0. Use the exact files in the manifest; other Z-Image variants have separate weights and recipes.
+
+## Z-Image Turbo Union: edge-conditioned generation
+
+[Graph](../workflows/comfyui/image_z_image_turbo_fun_union_controlnet.json). **Input:** reference image and prompt. **Output:** a generated image conditioned by its Canny edges. Preview the Canny branch and retain only the edges that describe the structure you want.
+
+The [Union control weight](https://huggingface.co/alibaba-pai/Z-Image-Turbo-Fun-Controlnet-Union) goes into **`models/model_patches/`**, as the `ModelPatchLoader` expects. It is not a conventional ControlNet-folder download. The copied graph exercises the edge-conditioning path; arbitrary pose/depth maps are not validated by it. Conditioning does not promise exact geometry or protected pixels.
+
+## LongCat: text to image
+
+[Graph](../workflows/comfyui/image_longcat_text_to_image.json). **Input:** prompt, resolution, and seed. **Output:** image. Inspect the embedded generation subgraph, its resolution selector, guidance, and the active diffusion model.
+
+The [upstream LongCat Image](https://huggingface.co/meituan-longcat/LongCat-Image) declares Apache-2.0. The shared Qwen encoder link in this copy points to the byte-identical Qwen-family repack; both original LFS hashes were compared. A shared encoder does not make LongCat and Qwen sampling interchangeable.
+
+## LongCat: image editing
+
+[Graph](../workflows/comfyui/image_longcat_image_edit.json). **Input:** one image and an edit instruction. **Output:** edited image and source/result comparison. Replace the example image and keep one specific edit in the first instruction. Inspect subject shape, typography, color, and details beyond the requested change.
+
+The [upstream edit model](https://huggingface.co/meituan-longcat/LongCat-Image-Edit) declares Apache-2.0. The diffusion download now points to the byte-identical Comfy Org repack, with both source LFS hashes compared. This graph has no spatial protection mask; an instruction does not establish exact preservation of the remaining image.
+
+## Chroma1-HD: text to image
+
+[Graph](../workflows/comfyui/image_chroma_text_to_image.json). **Input:** positive/negative prompts, seed, dimensions, and sampler settings. **Output:** image. The graph uses the mixed FP8 Chroma1-HD repack and the T5 encoder, with explicit tokenizer-padding controls. These controls exist in the pinned ComfyUI core snapshot; runtime compatibility remains unexecuted.
+
+The [original model](https://huggingface.co/lodestones/Chroma1-HD), [FP8 conversion](https://huggingface.co/silveroxides/Chroma1-HD-fp8-scaled), and [Comfy Org repack](https://huggingface.co/Comfy-Org/Chroma1-HD_repackaged) declare Apache-2.0. Quantization does not imply identical output to the original precision.
+
+## Ovis-Image: text to image
+
+[Graph](../workflows/comfyui/image_ovis_text_to_image.json). **Input:** prompt, dimensions, and seed. **Output:** image. Load the Ovis diffusion model and **Ovis 2.5 encoder**, plus the named VAE. The text encoder differs from the Qwen and T5 paths above; match the selected filename and loader type.
+
+The [upstream Ovis-Image-7B](https://huggingface.co/ATH-MaaS/Ovis-Image-7B) and [Comfy Org repack](https://huggingface.co/Comfy-Org/Ovis-Image) declare Apache-2.0. No comparative image-quality, text-rendering, timing, or memory benchmark is claimed for these added families.
 
 All model URLs, revisions, bytes, and supplied LFS hashes are in [model-manifest.json](model-manifest.json). [Download footprint guide](model-downloads.md) · [Hardware](hardware.md) · [Credits and modifications](../NOTICE.md).

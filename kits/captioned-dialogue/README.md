@@ -12,4 +12,6 @@ Turn a short spoken clip into editable captions and a delivery package. No paid 
 
 **Keep:** original recording, corrected caption files, uncompressed audio master, delivery MP4, settings. **Check:** every word, first/last captions, sync, clipping, and actual destination preview.
 
+For word highlights, use the corrected `transcript.json` with [21 Word captions](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/21_word_highlight_captions.ipynb). For audio without footage, [20 Audiogram](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/20_audiogram_video.ipynb) creates a vertical waveform video. The [narrated-reel kit](../narrated-reel/README.md) demonstrates their handoff and adds an optional script-to-voiceover starting point.
+
 [Actual demo transcript](../../examples/narration-transcript.txt) · [Editable SRT](../../examples/narration-transcript.srt) · [Noisy demo audio](../../examples/audio-before.wav) · [Processed audio](../../examples/audio-after.wav).

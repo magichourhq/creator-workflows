@@ -1,0 +1,202 @@
+[
+  {
+    "start": 0.0,
+    "end": 6.54,
+    "text": "Welcome to the Creator Workshop. Start with one image. Make a clean cut out, choose a new",
+    "words": [
+      {
+        "start": 0.0,
+        "end": 0.46,
+        "word": " Welcome",
+        "probability": 0.596451997756958
+      },
+      {
+        "start": 0.46,
+        "end": 0.88,
+        "word": " to",
+        "probability": 0.9665734767913818
+      },
+      {
+        "start": 0.88,
+        "end": 1.04,
+        "word": " the",
+        "probability": 0.9401933550834656
+      },
+      {
+        "start": 1.04,
+        "end": 1.42,
+        "word": " Creator",
+        "probability": 0.765225887298584
+      },
+      {
+        "start": 1.42,
+        "end": 2.02,
+        "word": " Workshop.",
+        "probability": 0.858378529548645
+      },
+      {
+        "start": 2.9,
+        "end": 2.94,
+        "word": " Start",
+        "probability": 0.9880842566490173
+      },
+      {
+        "start": 2.94,
+        "end": 3.24,
+        "word": " with",
+        "probability": 0.9938997030258179
+      },
+      {
+        "start": 3.24,
+        "end": 3.5,
+        "word": " one",
+        "probability": 0.7667942643165588
+      },
+      {
+        "start": 3.5,
+        "end": 4.02,
+        "word": " image.",
+        "probability": 0.9948484897613525
+      },
+      {
+        "start": 4.5,
+        "end": 4.56,
+        "word": " Make",
+        "probability": 0.9840638637542725
+      },
+      {
+        "start": 4.56,
+        "end": 4.8,
+        "word": " a",
+        "probability": 0.9919981360435486
+      },
+      {
+        "start": 4.8,
+        "end": 5.08,
+        "word": " clean",
+        "probability": 0.9486432075500488
+      },
+      {
+        "start": 5.08,
+        "end": 5.36,
+        "word": " cut",
+        "probability": 0.7386749386787415
+      },
+      {
+        "start": 5.36,
+        "end": 5.84,
+        "word": " out,",
+        "probability": 0.667673647403717
+      },
+      {
+        "start": 5.86,
+        "end": 6.16,
+        "word": " choose",
+        "probability": 0.8920478820800781
+      },
+      {
+        "start": 6.16,
+        "end": 6.32,
+        "word": " a",
+        "probability": 0.9909079074859619
+      },
+      {
+        "start": 6.32,
+        "end": 6.54,
+        "word": " new",
+        "probability": 0.9837353229522705
+      }
+    ]
+  },
+  {
+    "start": 6.54,
+    "end": 12.8,
+    "text": "background and export a short video. Keep your original files and compare every result.",
+    "words": [
+      {
+        "start": 6.54,
+        "end": 7.06,
+        "word": " background",
+        "probability": 0.17012260854244232
+      },
+      {
+        "start": 7.06,
+        "end": 7.7,
+        "word": " and",
+        "probability": 0.39332079887390137
+      },
+      {
+        "start": 7.7,
+        "end": 8.04,
+        "word": " export",
+        "probability": 0.8991245031356812
+      },
+      {
+        "start": 8.04,
+        "end": 8.34,
+        "word": " a",
+        "probability": 0.9834677577018738
+      },
+      {
+        "start": 8.34,
+        "end": 8.66,
+        "word": " short",
+        "probability": 0.960827112197876
+      },
+      {
+        "start": 8.66,
+        "end": 9.1,
+        "word": " video.",
+        "probability": 0.9306084513664246
+      },
+      {
+        "start": 9.66,
+        "end": 9.98,
+        "word": " Keep",
+        "probability": 0.9530814290046692
+      },
+      {
+        "start": 9.98,
+        "end": 10.22,
+        "word": " your",
+        "probability": 0.9887707233428955
+      },
+      {
+        "start": 10.22,
+        "end": 10.64,
+        "word": " original",
+        "probability": 0.996841311454773
+      },
+      {
+        "start": 10.64,
+        "end": 11.16,
+        "word": " files",
+        "probability": 0.9888573288917542
+      },
+      {
+        "start": 11.16,
+        "end": 11.66,
+        "word": " and",
+        "probability": 0.8969376087188721
+      },
+      {
+        "start": 11.66,
+        "end": 11.96,
+        "word": " compare",
+        "probability": 0.9988812804222107
+      },
+      {
+        "start": 11.96,
+        "end": 12.42,
+        "word": " every",
+        "probability": 0.997884213924408
+      },
+      {
+        "start": 12.42,
+        "end": 12.8,
+        "word": " result.",
+        "probability": 0.953219473361969
+      }
+    ]
+  }
+]

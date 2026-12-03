@@ -127,26 +127,74 @@
       "syntax": "passed",
       "execution": "CPU demo executed in local Jupyter",
       "wall_seconds": 0.931
+    },
+    {
+      "file": "notebooks/17_kokoro_voiceover_cpu.ipynb",
+      "sha256": "c54130990a548b1a6ee6082cd0bc785e2f6ef02d0df152a27527419576a4e9f3",
+      "schema": "passed",
+      "syntax": "passed",
+      "execution": "CPU demo executed in local Jupyter",
+      "wall_seconds": 8.746
+    },
+    {
+      "file": "notebooks/18_lama_object_removal_cpu.ipynb",
+      "sha256": "8108c4a3c646fddb1424ec9d0a6850986de6d3649910aa82e70851e896348201",
+      "schema": "passed",
+      "syntax": "passed",
+      "execution": "CPU demo executed in local Jupyter",
+      "wall_seconds": 15.417
+    },
+    {
+      "file": "notebooks/19_video_cutout_cpu.ipynb",
+      "sha256": "7442f44e9a2c758baced4913caa55f5caf7e34d1cc5ab2288e9eee01a97b459d",
+      "schema": "passed",
+      "syntax": "passed",
+      "execution": "CPU demo executed in local Jupyter",
+      "wall_seconds": 11.137
+    },
+    {
+      "file": "notebooks/20_audiogram_video.ipynb",
+      "sha256": "f20874cfe124f8cd495042df1e863a38319e1cfe9783d44918e0fb5b4f3b548e",
+      "schema": "passed",
+      "syntax": "passed",
+      "execution": "CPU demo executed in local Jupyter",
+      "wall_seconds": 5.489
+    },
+    {
+      "file": "notebooks/21_word_highlight_captions.ipynb",
+      "sha256": "f276e2e2707b404f2ac8f9b86eee69ffcf6a60455dfd9cbdc29f6a199284443e",
+      "schema": "passed",
+      "syntax": "passed",
+      "execution": "CPU demo executed in local Jupyter",
+      "wall_seconds": 3.622
     }
   ],
   "graphs": {
-    "count": 28,
+    "count": 34,
     "json_connections": "passed, including origin/target port consistency through embedded subgraphs",
     "runtime_import": "not performed",
     "gpu_inference": "not performed",
     "node_source_identifiers": {
-      "checked": 99,
-      "found": 99,
+      "checked": 106,
+      "found": 106,
       "comfyui_revision": "84cae57637451eb1f5001605fb502ea823167b80"
     },
-    "connections_checked": 868
+    "connections_checked": 1003,
+    "frontend_only_types_excluded_from_backend_identifier_count": [
+      "MarkdownNote",
+      "Note",
+      "PrimitiveNode"
+    ]
   },
   "model_download_links": {
-    "checked": 56,
-    "http_head_200": 56,
+    "checked": 66,
+    "http_head_200": 66,
     "weights_downloaded": false,
     "all_manifest_urls_revision_pinned": true,
-    "hashes_supplied": 56
+    "hashes_supplied": 66,
+    "reused_prior_head_checks": 56,
+    "new_head_checks": 10,
+    "scope": "Graph model metadata URLs only; actual CPU notebook weight downloads recorded separately."
   },
   "examples": {
     "delivery-poster.jpg": "1201be78c27c062636838f1abb0be1e227f02a1f49aed274073946281cf569f3",
@@ -179,7 +227,27 @@
     "masks-demo.png": "4015c1e0a84e2cf3c63d318231a1fcecda87689d72c634493119cb0a2629cd0d",
     "color-match-demo.png": "59d8d01aae39eab4738651b99d98f5fc65e29a9a8c2e011d392c30b0e8bf5e96",
     "delivery-demo.mp4": "aa7b63cc5a6628db9e0bbc4cde2567e1cc08db5d86be5c9807490ebdbac652f0",
-    "fuji-apple-low-res.png": "cb3eae8f48fb6f498642eb19f118487578e5f33896b4053d0df9d4293df467e8"
+    "fuji-apple-low-res.png": "cb3eae8f48fb6f498642eb19f118487578e5f33896b4053d0df9d4293df467e8",
+    "kokoro-voiceover.wav": "15f6b560ff99dc8431222957d0735bf1cab20a16576e3bffd5a47e304af45695",
+    "kokoro-script.txt": "f4e3f3d8bebf70394b439443e9c11a41a5a1cb343f7eac83e7d8b8872b04e090",
+    "object-removal-demo.png": "42ef58fe6f8bfc97ad9b16870af0acaa2ea1e998d12cc6d558af11880373bc43",
+    "object-removal-source.png": "3cc38f3a596618c99b24cf60773f567ede9cc3c329abe2ec182dfe4fc2834ce9",
+    "object-removal-mask.png": "27c7b146b023517eb69e9702610bc0f8ecacaa28db5dbd43258d4c5417ebe838",
+    "object-removal-result.png": "484337231d884084a1b8a2a16db60404b9c5bf7e23491e5c551017cbf121e41f",
+    "video-cutout-demo.png": "56a77487ca2777f5c63292e38625a05c15602ed6d951fcde0856457766b87a20",
+    "video-cutout-demo.mp4": "0834facf15049718db577c6a5b6123d2fdbf9234df0b2dae027ad8cde2767b99",
+    "audiogram-demo.mp4": "748d8b6a42cf625f062cd42d328ae6cb3ec563ab2ef9e93ddaf4553b1ba3be63",
+    "audiogram-poster.jpg": "f49cfcaec07c06046cdb25777373fdb9b17913e9e58e67cfa75f16a4d63ac103",
+    "word-captions-demo.mp4": "b61cce2a046a400dec33ea9b6ad9fb516bfc0e2b00f456e3c0a1313f32abe647",
+    "word-captions-poster.jpg": "585805e43197a724d2f7739e1cc94c61593adc3f09dfedf135a91f9274d50996",
+    "word-captions.ass": "d33b9f962548e5801dd3270450b8d3adaf8969c43dac6980fe98da882142f911",
+    "narrated-reel-demo.mp4": "540606ca784580152fc84648be289ee9f76b4088cb4a813efc14ba4e9a264b1c",
+    "narrated-reel-poster.jpg": "5403050e1297bfd0c1fd8bcdeb7be1317e6c9ee18854c966cb50c4665bdc9a79",
+    "narrated-reel.ass": "66f051d47a289eb2b40effa8f9567456d2ca7bec70796d05ed0bb8036b6739e6",
+    "kokoro-words.json": "6772b06d853c3ecd52be22a4eba1097242d9a521945a1264ea51ae802af64b8d",
+    "kokoro-transcript.txt": "d524ae21ad2588b81b6f26ec445dc8e136fa9f0a125553a21c268d9812c8edb5",
+    "cutout-sequence-demo.zip": "156a2d3c0921587f677562e8730f50bed80f73291dbe07f484f011866a2f8ef9",
+    "narration-words.json": "35fa07a1df5fbe830d82e63a500d398a523fe4e1fce5b30660a689c7e98a41cd"
   },
   "limits": [
     "Hosted Colab upload/download controls and complete fresh-machine installs untested",
@@ -212,6 +280,24 @@
       "input": "downsampled original drawing and public-domain USDA object photo",
       "runtime": "ONNX Runtime 1.24.4 CPU",
       "weights_redistributed": false
+    },
+    {
+      "model": "Kokoro v1.0 quantized ONNX",
+      "input": "original short script",
+      "runtime": "kokoro-onnx 0.6.1 / ONNX Runtime 1.24.4 CPU",
+      "weights_redistributed": false
+    },
+    {
+      "model": "LaMa FP32 fixed-512 ONNX",
+      "input": "original drawn vase scene and mask; default and local mask-file paths",
+      "runtime": "ONNX Runtime 1.24.4 CPU",
+      "weights_redistributed": false
+    },
+    {
+      "model": "U2-NetP on sampled video frames",
+      "input": "original moving-bottle drawing, silent and with synthetic source audio",
+      "runtime": "ONNX Runtime 1.24.4 CPU",
+      "weights_redistributed": false
     }
   ],
   "elite_expansion_date_pacific": "2026-12-02",
@@ -233,5 +319,66 @@
       "execution": "Actual notebook cells executed on documented local input"
     }
   ],
-  "cpu_notebook_demos_executed": 13
+  "cpu_notebook_demos_executed": 18,
+  "fourth_expansion_date_pacific": "2026-12-02",
+  "fourth_expansion_environment": {
+    "python": "3.12.3",
+    "numpy": "2.2.6",
+    "onnxruntime": "1.24.4",
+    "kokoro-onnx": "0.6.1",
+    "soundfile": "0.13.1",
+    "phonemizer": "3.6.0",
+    "espeakng-loader": "0.2.4",
+    "ffmpeg": "6.1.1",
+    "gpu": false
+  },
+  "additional_file_input_executions": [
+    {
+      "file": "notebooks/19_video_cutout_cpu.ipynb",
+      "source_sha256": "7442f44e9a2c758baced4913caa55f5caf7e34d1cc5ab2288e9eee01a97b459d",
+      "variant": "USE_DEMO=False and local file paths",
+      "wall_seconds": 11.166,
+      "execution": "completed"
+    },
+    {
+      "file": "notebooks/18_lama_object_removal_cpu.ipynb",
+      "source_sha256": "8108c4a3c646fddb1424ec9d0a6850986de6d3649910aa82e70851e896348201",
+      "variant": "USE_DEMO=False and local file paths; mask dilation 0 for mask-file path",
+      "wall_seconds": 15.13,
+      "execution": "completed"
+    }
+  ],
+  "narrated_reel_handoff": {
+    "execution": "completed in local Jupyter",
+    "steps": [
+      {
+        "file": "notebooks/05_whisper_subtitles.ipynb",
+        "sha256": "0d584b128dd6d7d74c5ed7005bc90e1fb2bac4a4ac8bb0af04721e57a069435c",
+        "schema": "passed",
+        "syntax": "passed",
+        "execution": "CPU local file input executed",
+        "wall_seconds": 2.749
+      },
+      {
+        "file": "notebooks/20_audiogram_video.ipynb",
+        "sha256": "f20874cfe124f8cd495042df1e863a38319e1cfe9783d44918e0fb5b4f3b548e",
+        "schema": "passed",
+        "syntax": "passed",
+        "execution": "CPU local file input executed",
+        "wall_seconds": 3.362
+      },
+      {
+        "file": "notebooks/21_word_highlight_captions.ipynb",
+        "sha256": "f276e2e2707b404f2ac8f9b86eee69ffcf6a60455dfd9cbdc29f6a199284443e",
+        "schema": "passed",
+        "syntax": "passed",
+        "execution": "CPU local file input executed",
+        "wall_seconds": 2.005
+      }
+    ],
+    "voiceover_notebook": "notebooks/17_kokoro_voiceover_cpu.ipynb",
+    "result": "examples/narrated-reel-demo.mp4",
+    "input_rights": "Original script and supplied synthetic model voice; no cloned or captured speaker",
+    "limits": "One short English synthetic example; no naturalness, broad accuracy, or exact word-alignment claim."
+  }
 }

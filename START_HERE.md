@@ -4,6 +4,9 @@ Pick one path. Run its CPU demo before uploading your own work. Every notebook o
 
 | Your goal | First notebook | What should appear |
 | --- | --- | --- |
+| Write a script and hear it | [17 Kokoro voiceover](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/17_kokoro_voiceover_cpu.ipynb) | WAV voiceover and editable script |
+| Remove a distracting object | [18 LaMa repair](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/18_lama_object_removal_cpu.ipynb) | Source, exact white-edit mask, generated repair |
+| Make a short transparent sequence | [19 Video cutout](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/19_video_cutout_cpu.ipynb) | RGBA PNGs, lossless masks, preview MP4 |
 | Extract a clean subject | [09 Background removal](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/09_background_removal_cpu.ipynb) | Source/mask/composite comparison plus transparent PNG |
 | Get editable captions | [05 CPU Whisper](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/05_whisper_subtitles.ipynb) | Transcript, SRT/VTT, and word timestamps |
 | Inspect a clip's shots | [12 Shot pack](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/12_shot_and_keyframe_pack.ipynb) | Three demo shots, times, representative frames, contact sheet |
@@ -18,6 +21,8 @@ Pick one path. Run its CPU demo before uploading your own work. Every notebook o
 
 ## Continue with a starter kit
 
+- [Narrated reel](kits/narrated-reel/README.md): script → voiceover → word timestamps → waveform video → animated captions; complete local CPU handoff demonstrated.
+- [Motion cutout](kits/motion-cutout/README.md): short clip → RGBA frames and editable masks → background in your editor.
 - [Product studio](kits/product-studio/README.md): photo → cutout → composite → social crops, with an optional generated lighting variation.
 - [Captioned dialogue](kits/captioned-dialogue/README.md): narration → editable captions → audio cleanup → delivery package.
 - [Shot lab](kits/shot-lab/README.md): clip → shot references → storyboard → short loop or generated transition.

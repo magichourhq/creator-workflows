@@ -1,0 +1,137 @@
+[
+  {
+    "start": 0.0,
+    "end": 1.62,
+    "text": "Start with one clear idea.",
+    "words": [
+      {
+        "start": 0.0,
+        "end": 0.38,
+        "word": " Start",
+        "probability": 0.8449919819831848
+      },
+      {
+        "start": 0.38,
+        "end": 0.62,
+        "word": " with",
+        "probability": 0.9990401864051819
+      },
+      {
+        "start": 0.62,
+        "end": 0.9,
+        "word": " one",
+        "probability": 0.9890401363372803
+      },
+      {
+        "start": 0.9,
+        "end": 1.14,
+        "word": " clear",
+        "probability": 0.9934983253479004
+      },
+      {
+        "start": 1.14,
+        "end": 1.62,
+        "word": " idea.",
+        "probability": 0.9976381063461304
+      }
+    ]
+  },
+  {
+    "start": 2.2,
+    "end": 3.98,
+    "text": "Make a short draft, listen closely,",
+    "words": [
+      {
+        "start": 2.2,
+        "end": 2.22,
+        "word": " Make",
+        "probability": 0.9942882061004639
+      },
+      {
+        "start": 2.22,
+        "end": 2.42,
+        "word": " a",
+        "probability": 0.9987995624542236
+      },
+      {
+        "start": 2.42,
+        "end": 2.64,
+        "word": " short",
+        "probability": 0.9933990240097046
+      },
+      {
+        "start": 2.64,
+        "end": 3.1,
+        "word": " draft,",
+        "probability": 0.9925404191017151
+      },
+      {
+        "start": 3.34,
+        "end": 3.5,
+        "word": " listen",
+        "probability": 0.9833778142929077
+      },
+      {
+        "start": 3.5,
+        "end": 3.98,
+        "word": " closely,",
+        "probability": 0.9986672401428223
+      }
+    ]
+  },
+  {
+    "start": 4.4,
+    "end": 6.04,
+    "text": "and keep the version that tells your story.",
+    "words": [
+      {
+        "start": 4.4,
+        "end": 4.52,
+        "word": " and",
+        "probability": 0.9981729984283447
+      },
+      {
+        "start": 4.52,
+        "end": 4.7,
+        "word": " keep",
+        "probability": 0.995823860168457
+      },
+      {
+        "start": 4.7,
+        "end": 4.86,
+        "word": " the",
+        "probability": 0.9963284134864807
+      },
+      {
+        "start": 4.86,
+        "end": 5.06,
+        "word": " version",
+        "probability": 0.9973784685134888
+      },
+      {
+        "start": 5.06,
+        "end": 5.4,
+        "word": " that",
+        "probability": 0.9982141256332397
+      },
+      {
+        "start": 5.4,
+        "end": 5.58,
+        "word": " tells",
+        "probability": 0.9984939098358154
+      },
+      {
+        "start": 5.58,
+        "end": 5.8,
+        "word": " your",
+        "probability": 0.9931430816650391
+      },
+      {
+        "start": 5.8,
+        "end": 6.04,
+        "word": " story.",
+        "probability": 0.9994441866874695
+      }
+    ]
+  }
+]

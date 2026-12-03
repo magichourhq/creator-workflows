@@ -151,7 +151,9 @@
         "image_qwen_image_instantx_inpainting_controlnet.json",
         "image_qwen_image_layered.json",
         "image_qwen_image_union_control_lora.json",
-        "template_qwen_multiangle.app.json"
+        "template_qwen_multiangle.app.json",
+        "image_longcat_image_edit.json",
+        "image_longcat_text_to_image.json"
       ],
       "revision": "1f12b17be14c89b026c51a91d67c32f84bb047bc",
       "license": "apache-2.0",
@@ -551,7 +553,8 @@
       "directory": "vae",
       "repository": "Comfy-Org/Lumina_Image_2.0_Repackaged",
       "used_by": [
-        "flux_schnell_full_text_to_image.json"
+        "flux_schnell_full_text_to_image.json",
+        "image_chroma_text_to_image.json"
       ],
       "revision": "5b072540ef86570fecb8249c505f23d5bdeb88cd",
       "license": "apache-2.0",
@@ -977,6 +980,182 @@
       "optional_bypassed": false,
       "bytes": 10000937656,
       "sha256": "680a45b769e2e6ed0ef3710a32ad824baa85d546e534b6f49adcd2b32d42d29a"
+    },
+    {
+      "name": "t5xxl_fp8_e4m3fn_scaled.safetensors",
+      "url": "https://huggingface.co/comfyanonymous/flux_text_encoders/resolve/6af2a98e3f615bdfa612fbd85da93d1ed5f69ef5/t5xxl_fp8_e4m3fn_scaled.safetensors",
+      "directory": "text_encoders",
+      "repository": "comfyanonymous/flux_text_encoders",
+      "used_by": [
+        "image_chroma_text_to_image.json"
+      ],
+      "revision": "6af2a98e3f615bdfa612fbd85da93d1ed5f69ef5",
+      "license": "apache-2.0",
+      "license_name": null,
+      "gated": false,
+      "model_card": "https://huggingface.co/comfyanonymous/flux_text_encoders",
+      "optional_bypassed": false,
+      "bytes": 5157348688,
+      "sha256": "a498f0485dc9536735258018417c3fd7758dc3bccc0a645feaa472b34955557a"
+    },
+    {
+      "name": "Chroma1-HD-fp8mixed.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/Chroma1-HD_repackaged/resolve/595f6c4194ea076c87f2d88f753f331edc221644/split_files/diffusion_models/Chroma1-HD-fp8mixed.safetensors",
+      "directory": "diffusion_models",
+      "repository": "Comfy-Org/Chroma1-HD_repackaged",
+      "used_by": [
+        "image_chroma_text_to_image.json"
+      ],
+      "revision": "595f6c4194ea076c87f2d88f753f331edc221644",
+      "license": "apache-2.0",
+      "license_name": null,
+      "gated": false,
+      "model_card": "https://huggingface.co/Comfy-Org/Chroma1-HD_repackaged",
+      "optional_bypassed": false,
+      "bytes": 9193379316,
+      "sha256": "a2928ca6075f308f4d5e2182e2b96120fa8ad270ec6ea9b1b5c724c85c49a575"
+    },
+    {
+      "name": "ae.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/vae/ae.safetensors",
+      "directory": "vae",
+      "repository": "Comfy-Org/z_image_turbo",
+      "used_by": [
+        "image_longcat_image_edit.json",
+        "image_longcat_text_to_image.json",
+        "image_ovis_text_to_image.json",
+        "image_z_image_turbo.json",
+        "image_z_image_turbo_fun_union_controlnet.json"
+      ],
+      "revision": "6fc90a3b1b653e935a0d175e260736de25b84df5",
+      "license": "apache-2.0",
+      "license_name": null,
+      "gated": false,
+      "model_card": "https://huggingface.co/Comfy-Org/z_image_turbo",
+      "optional_bypassed": false,
+      "bytes": 335304388,
+      "sha256": "afc8e28272cd15db3919bacdb6918ce9c1ed22e96cb12c4d5ed0fba823529e38"
+    },
+    {
+      "name": "longcat_image_edit_bf16.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/LongCat-Image/resolve/d49457a376940fa670ac73f4e21763c56638f19c/split_files/diffusion_models/longcat_image_edit_bf16.safetensors",
+      "directory": "diffusion_models",
+      "repository": "Comfy-Org/LongCat-Image",
+      "used_by": [
+        "image_longcat_image_edit.json"
+      ],
+      "revision": "d49457a376940fa670ac73f4e21763c56638f19c",
+      "license": "apache-2.0",
+      "license_name": null,
+      "gated": false,
+      "model_card": "https://huggingface.co/Comfy-Org/LongCat-Image",
+      "optional_bypassed": false,
+      "bytes": 12541383144,
+      "sha256": "8e65ba6ab2f6b323c1619347cd681e4ff78a017b608c82c7bf30f1d125925fab"
+    },
+    {
+      "name": "longcat_image_bf16.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/LongCat-Image/resolve/d49457a376940fa670ac73f4e21763c56638f19c/split_files/diffusion_models/longcat_image_bf16.safetensors",
+      "directory": "diffusion_models",
+      "repository": "Comfy-Org/LongCat-Image",
+      "used_by": [
+        "image_longcat_text_to_image.json"
+      ],
+      "revision": "d49457a376940fa670ac73f4e21763c56638f19c",
+      "license": "apache-2.0",
+      "license_name": null,
+      "gated": false,
+      "model_card": "https://huggingface.co/Comfy-Org/LongCat-Image",
+      "optional_bypassed": false,
+      "bytes": 12541383144,
+      "sha256": "7c83c314a3d879d43e5700072033256000f46a56900ae48b209a77ac1921488b"
+    },
+    {
+      "name": "ovis_image_bf16.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/Ovis-Image/resolve/b7d0cb855e82448c28936c9907a143bf319c80a0/split_files/diffusion_models/ovis_image_bf16.safetensors",
+      "directory": "diffusion_models",
+      "repository": "Comfy-Org/Ovis-Image",
+      "used_by": [
+        "image_ovis_text_to_image.json"
+      ],
+      "revision": "b7d0cb855e82448c28936c9907a143bf319c80a0",
+      "license": "apache-2.0",
+      "license_name": null,
+      "gated": false,
+      "model_card": "https://huggingface.co/Comfy-Org/Ovis-Image",
+      "optional_bypassed": false,
+      "bytes": 14740943536,
+      "sha256": "eb3d9e1b201412b3b527472cf82a2c5add6b5a40a37e94d99f11c381f18a9e2b"
+    },
+    {
+      "name": "ovis_2.5.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/Ovis-Image/resolve/b7d0cb855e82448c28936c9907a143bf319c80a0/split_files/text_encoders/ovis_2.5.safetensors",
+      "directory": "text_encoders",
+      "repository": "Comfy-Org/Ovis-Image",
+      "used_by": [
+        "image_ovis_text_to_image.json"
+      ],
+      "revision": "b7d0cb855e82448c28936c9907a143bf319c80a0",
+      "license": "apache-2.0",
+      "license_name": null,
+      "gated": false,
+      "model_card": "https://huggingface.co/Comfy-Org/Ovis-Image",
+      "optional_bypassed": false,
+      "bytes": 5140950080,
+      "sha256": "f453ee5e7a25cb23cf2adf7aae3e5b405f22097cb67f2cfcca029688cb3f740d"
+    },
+    {
+      "name": "qwen_3_4b.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/text_encoders/qwen_3_4b.safetensors",
+      "directory": "text_encoders",
+      "repository": "Comfy-Org/z_image_turbo",
+      "used_by": [
+        "image_z_image_turbo.json",
+        "image_z_image_turbo_fun_union_controlnet.json"
+      ],
+      "revision": "6fc90a3b1b653e935a0d175e260736de25b84df5",
+      "license": "apache-2.0",
+      "license_name": null,
+      "gated": false,
+      "model_card": "https://huggingface.co/Comfy-Org/z_image_turbo",
+      "optional_bypassed": false,
+      "bytes": 8044982048,
+      "sha256": "6c671498573ac2f7a5501502ccce8d2b08ea6ca2f661c458e708f36b36edfc5a"
+    },
+    {
+      "name": "z_image_turbo_bf16.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/diffusion_models/z_image_turbo_bf16.safetensors",
+      "directory": "diffusion_models",
+      "repository": "Comfy-Org/z_image_turbo",
+      "used_by": [
+        "image_z_image_turbo.json",
+        "image_z_image_turbo_fun_union_controlnet.json"
+      ],
+      "revision": "6fc90a3b1b653e935a0d175e260736de25b84df5",
+      "license": "apache-2.0",
+      "license_name": null,
+      "gated": false,
+      "model_card": "https://huggingface.co/Comfy-Org/z_image_turbo",
+      "optional_bypassed": false,
+      "bytes": 12309866400,
+      "sha256": "2407613050b809ffdff18a4ac99af83ea6b95443ecebdf80e064a79c825574a6"
+    },
+    {
+      "name": "Z-Image-Turbo-Fun-Controlnet-Union.safetensors",
+      "url": "https://huggingface.co/alibaba-pai/Z-Image-Turbo-Fun-Controlnet-Union/resolve/01c794d57ff16844b24d0580471fa9d686e7a465/Z-Image-Turbo-Fun-Controlnet-Union.safetensors",
+      "directory": "model_patches",
+      "repository": "alibaba-pai/Z-Image-Turbo-Fun-Controlnet-Union",
+      "used_by": [
+        "image_z_image_turbo_fun_union_controlnet.json"
+      ],
+      "revision": "01c794d57ff16844b24d0580471fa9d686e7a465",
+      "license": "apache-2.0",
+      "license_name": null,
+      "gated": false,
+      "model_card": "https://huggingface.co/alibaba-pai/Z-Image-Turbo-Fun-Controlnet-Union",
+      "optional_bypassed": false,
+      "bytes": 3101572408,
+      "sha256": "86c085c0d7853f12ce5183499934b54d08371c60f549c5a6b20615cd23989388"
     }
   ],
   "notebook_models": {
@@ -1011,7 +1190,11 @@
       "model_card": "https://github.com/xuebinqin/U-2-Net",
       "provenance": "U2-NetP converted to ONNX by rembg; Apache-2.0 upstream project, MIT rembg wrapper. Exact weight notice is not independently audited.",
       "sha256": "309c8469258dda742793dce0ebea8e6dd393174f89934733ecc8b14c76f4ddd8",
-      "bytes": 4574861
+      "bytes": 4574861,
+      "used_by": [
+        "notebooks/09_background_removal_cpu.ipynb",
+        "notebooks/19_video_cutout_cpu.ipynb"
+      ]
     },
     "Systran/faster-whisper-tiny.en": {
       "revision": "0d3d19a32d3338f10357c0889762bd8d64bbdeba",
@@ -1032,8 +1215,46 @@
       "gated": false,
       "sha256": "ec90f9f71386729be0d7ffb324ac4c61a55f3539c8e7ff42ab57984952005ce9",
       "model_card": "https://huggingface.co/othytenk/realesrgan-x4plus"
+    },
+    "onnx-community/Kokoro-82M-v1.0-ONNX": {
+      "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+      "license": "apache-2.0",
+      "gated": false,
+      "model_card": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX",
+      "upstream_model": "https://huggingface.co/hexgrad/Kokoro-82M",
+      "files": [
+        {
+          "path": "onnx/model_quantized.onnx",
+          "bytes": 92361116,
+          "sha256": "fbae9257e1e05ffc727e951ef9b9c98418e6d79f1c9b6b13bd59f5c9028a1478"
+        },
+        {
+          "path": "voices/af_heart.bin",
+          "bytes": 522240,
+          "sha256": "d583ccff3cdca2f7fae535cb998ac07e9fcb90f09737b9a41fa2734ec44a8f0b"
+        }
+      ],
+      "used_by": [
+        "notebooks/17_kokoro_voiceover_cpu.ipynb"
+      ],
+      "runtime": "kokoro-onnx 0.6.1 (MIT); phonemizer/eSpeak retain their own GPL terms"
+    },
+    "Carve/LaMa-ONNX": {
+      "revision": "c3c0c9e468934d62e79c329e35d82dd09ff8c444",
+      "license": "apache-2.0",
+      "gated": false,
+      "model_card": "https://huggingface.co/Carve/LaMa-ONNX",
+      "upstream_model": "https://github.com/advimman/lama",
+      "file": "lama_fp32.onnx",
+      "bytes": 208044816,
+      "sha256": "1faef5301d78db7dda502fe59966957ec4b79dd64e16f03ed96913c7a4eb68d6",
+      "used_by": [
+        "notebooks/18_lama_object_removal_cpu.ipynb"
+      ],
+      "provenance": "Third-party fixed-512 FP32 export; card recommends it over the slower alternate export."
     }
   },
   "expanded_date": "2026-12-03",
-  "elite_expansion_date_pacific": "2026-12-02"
+  "elite_expansion_date_pacific": "2026-12-02",
+  "fourth_expansion_date_pacific": "2026-12-02"
 }

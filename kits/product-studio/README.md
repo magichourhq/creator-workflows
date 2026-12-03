@@ -13,6 +13,8 @@ Make a reusable cutout and a small set of image exports. The full CPU preparatio
 
 **Keep:** original image, corrected alpha, composite, three aspect ratios, recipe/settings. **Check:** alpha fringe on light/dark backgrounds, subject shape, small text, clipping at crop edges. No model promises exact identity or recovery of real missing detail.
 
+For a distracting object in a background plate, [18 LaMa repair](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/18_lama_object_removal_cpu.ipynb) adds a CPU white-mask removal path. Mask the unwanted object and its shadow; inspect the generated replacement. For a short moving product, the [motion-cutout kit](../motion-cutout/README.md) exports per-frame alpha and masks.
+
 Actual U²-NetP photo example:
 
 ![Photo, predicted mask, and white composite](../../examples/apple-removal-demo.png)
