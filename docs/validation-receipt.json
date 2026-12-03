@@ -1,0 +1,74 @@
+{
+  "date_pacific": "2026-12-02",
+  "environment": {
+    "platform": "Linux ARM64",
+    "python": "3.12.3",
+    "Pillow": "10.2.0",
+    "FFmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers"
+  },
+  "notebooks": [
+    {
+      "file": "notebooks/01_storyboard_and_reference_sheets.ipynb",
+      "sha256": "b8bc520951953927220f4f71a465927647e7ba68a0291c4278ae62f84b2ef06a",
+      "schema": "passed",
+      "syntax": "passed",
+      "execution": "CPU demo executed in local Jupyter"
+    },
+    {
+      "file": "notebooks/02_video_delivery_pack.ipynb",
+      "sha256": "49bf49ec9bafa652935aca3aafe09e19dcb0a0db519285b71c4bdb87ddf75be8",
+      "schema": "passed",
+      "syntax": "passed",
+      "execution": "CPU demo executed in local Jupyter"
+    },
+    {
+      "file": "notebooks/03_qwen_image_edit.ipynb",
+      "sha256": "f8447956b46f613b879ecbcc99b5bd66fccea76d4b2cc300eaaa5e5b1b4812da",
+      "schema": "passed",
+      "syntax": "passed",
+      "execution": "Model execution not performed"
+    },
+    {
+      "file": "notebooks/04_wan_text_to_video.ipynb",
+      "sha256": "7cb0b78cbf229c6afe9b846173b104b8238bdeaaf808e94235f3ef225bfa0759",
+      "schema": "passed",
+      "syntax": "passed",
+      "execution": "Model execution not performed"
+    },
+    {
+      "file": "notebooks/05_whisper_subtitles.ipynb",
+      "sha256": "a54e8c59e1e9cb9562e55f45b80018ddbe809fa5928ea74540075b08c08155ed",
+      "schema": "passed",
+      "syntax": "passed",
+      "execution": "Model execution not performed"
+    }
+  ],
+  "graphs": {
+    "count": 10,
+    "json_connections": "passed, including subgraphs",
+    "runtime_import": "not performed",
+    "gpu_inference": "not performed",
+    "node_source_identifiers": {
+      "checked": 55,
+      "found": 55,
+      "comfyui_revision": "84cae57637451eb1f5001605fb502ea823167b80"
+    }
+  },
+  "model_download_links": {
+    "checked": 28,
+    "http_head_200": 28,
+    "weights_downloaded": false
+  },
+  "examples": {
+    "delivery-poster.jpg": "1201be78c27c062636838f1abb0be1e227f02a1f49aed274073946281cf569f3",
+    "storyboard-demo.png": "96f7a9a0925a9c0c917c596d315123a0911985500deee01bfe913972228de291",
+    "delivery-preview.gif": "eb0c6b09fbd49a3bc998331625f0639aee6fcf2031ef8bad9d184cfb925da2b9",
+    "delivery-demo.mp4": "aa7b63cc5a6628db9e0bbc4cde2567e1cc08db5d86be5c9807490ebdbac652f0"
+  },
+  "limits": [
+    "Colab hosted upload/download controls untested",
+    "No fresh GPU or Whisper model execution",
+    "No GPU output quality, memory fit or timing measurements",
+    "Graph source checks do not prove runtime import or inference"
+  ]
+}

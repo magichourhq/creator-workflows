@@ -1,0 +1,88 @@
+{
+  "upstream_repository": "Comfy-Org/workflow_templates",
+  "upstream_revision": "97181282ce2832175ca70e76b5c355c013e3a9a8",
+  "comfyui_source_checked": "84cae57637451eb1f5001605fb502ea823167b80",
+  "checked_date": "2026-12-02",
+  "graphs": [
+    {
+      "file": "workflows/comfyui/flux_schnell_full_text_to_image.json",
+      "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/flux_schnell_full_text_to_image.json",
+      "upstream_git_blob": "83e75cb8d80e554dce2c28253ef1aa0bb9a5e7af",
+      "license": "MIT",
+      "changes": "Trailing newline may be normalized; graph content unchanged.",
+      "local_sha256": "d1149160a1ef824bafe37b604d5b89ca3907bcb70203ba1e877d23c796af1121"
+    },
+    {
+      "file": "workflows/comfyui/image_qwen_image.json",
+      "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/image_qwen_image.json",
+      "upstream_git_blob": "111e41ceeb115d39adc2ca4156424cc1186fbe6e",
+      "license": "MIT",
+      "changes": "Trailing newline may be normalized; graph content unchanged.",
+      "local_sha256": "9f48ad83dd117c853cd8d717cd67e20a809167f57cd4cca3c33b85f7a80e634f"
+    },
+    {
+      "file": "workflows/comfyui/image_qwen_image_edit_2511.json",
+      "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/image_qwen_image_edit_2511.json",
+      "upstream_git_blob": "0df10dac1bdb9a5f63f24134c70f6daee47af275",
+      "license": "MIT",
+      "changes": "Shared Qwen encoder URL points to the byte-identical file in the Qwen repository.",
+      "local_sha256": "2fa711c32f1074c3f94556d33781d65ef5d0c0bbce4b7c89cb999d3f23d455cd"
+    },
+    {
+      "file": "workflows/comfyui/image_qwen_image_layered.json",
+      "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/image_qwen_image_layered.json",
+      "upstream_git_blob": "2be89af6cf9ab6e3326af1dfd382a5bf6510e9b7",
+      "license": "MIT",
+      "changes": "Shared Qwen encoder URL points to the byte-identical file in the Qwen repository.",
+      "local_sha256": "541242535831c5be1f9c2b3698a1c9b67005a83b329362f54aae69d594440933"
+    },
+    {
+      "file": "workflows/comfyui/video_wan2_2_5B_ti2v.json",
+      "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/video_wan2_2_5B_ti2v.json",
+      "upstream_git_blob": "fb2a949eaaa9b83f04f94d345bebaef913529f4b",
+      "license": "MIT",
+      "changes": "Trailing newline may be normalized; graph content unchanged.",
+      "local_sha256": "53241db4041f6d181f929281dfe9678a92802a4c10208b7d6230985d8c810b78"
+    },
+    {
+      "file": "workflows/comfyui/video_wan2_2_14B_flf2v.json",
+      "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/video_wan2_2_14B_flf2v.json",
+      "upstream_git_blob": "0689ff3a0221e681ae4866e0a0ed1211ad27ec96",
+      "license": "MIT",
+      "changes": "Trailing newline may be normalized; graph content unchanged.",
+      "local_sha256": "ff505004c8c5db85c6b0615321fa600dacf4d9e30b5b635cc24547294a00bdc4"
+    },
+    {
+      "file": "workflows/comfyui/video_wan_vace_14B_v2v.json",
+      "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/video_wan_vace_14B_v2v.json",
+      "upstream_git_blob": "c375945f20459840da50cb18e3f5cf5d220a3be4",
+      "license": "MIT",
+      "changes": "CausVid LoRA nodes bypassed and labeled; their exact weight license was not established.",
+      "local_sha256": "36de0f1719f9f011d8b525934641e231454ab00834d6507a85e9c8d5f4322432"
+    },
+    {
+      "file": "workflows/comfyui/video_wan_vace_outpainting.json",
+      "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/video_wan_vace_outpainting.json",
+      "upstream_git_blob": "309f8a066098e4dd82f40e3308a1e2de33f1f00c",
+      "license": "MIT",
+      "changes": "CausVid LoRA nodes bypassed and labeled; their exact weight license was not established.",
+      "local_sha256": "24be7653fd613d6d540b2db2eacd41b5c6b019b6cb9b0f599c368e1218f7fe50"
+    },
+    {
+      "file": "workflows/comfyui/utility-gan_upscaler.json",
+      "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/utility-gan_upscaler.json",
+      "upstream_git_blob": "6bf599af945926b7999dafc8f7d65b18a1731acc",
+      "license": "MIT",
+      "changes": "Trailing newline may be normalized; graph content unchanged.",
+      "local_sha256": "4230c122155c08946b2117d7e7c9b402c82a76be33f48d457d50db0173cd6779"
+    },
+    {
+      "file": "workflows/comfyui/utility_birefnet_remove_background.json",
+      "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/utility_birefnet_remove_background.json",
+      "upstream_git_blob": "791a589be253748d8a7d41ac6d79c0a63307208d",
+      "license": "MIT",
+      "changes": "Trailing newline may be normalized; graph content unchanged.",
+      "local_sha256": "8f02ed40fe2cd553c738ce39de73b088e6be8cc0a0ab7a755bcb7c27c66f92be"
+    }
+  ]
+}
