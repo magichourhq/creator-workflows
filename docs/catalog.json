@@ -1,0 +1,275 @@
+{
+  "updated": "2026-12-03",
+  "notebooks": [
+    {
+      "file": "notebooks/01_storyboard_and_reference_sheets.ipynb",
+      "title": "Storyboard and reference sheets",
+      "colab": "https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/01_storyboard_and_reference_sheets.ipynb",
+      "execution": "CPU demo executed in local Jupyter"
+    },
+    {
+      "file": "notebooks/02_video_delivery_pack.ipynb",
+      "title": "Video delivery pack",
+      "colab": "https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/02_video_delivery_pack.ipynb",
+      "execution": "CPU demo executed in local Jupyter"
+    },
+    {
+      "file": "notebooks/03_qwen_image_edit.ipynb",
+      "title": "Qwen image edit: one change at a time",
+      "colab": "https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/03_qwen_image_edit.ipynb",
+      "execution": "Model execution not performed"
+    },
+    {
+      "file": "notebooks/04_wan_text_to_video.ipynb",
+      "title": "Wan text to video: a short first shot",
+      "colab": "https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/04_wan_text_to_video.ipynb",
+      "execution": "Model execution not performed"
+    },
+    {
+      "file": "notebooks/05_whisper_subtitles.ipynb",
+      "title": "Whisper subtitles for your edit",
+      "colab": "https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/05_whisper_subtitles.ipynb",
+      "execution": "Model execution not performed"
+    },
+    {
+      "file": "notebooks/06_masks_and_composites.ipynb",
+      "title": "Masks and composites",
+      "colab": "https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/06_masks_and_composites.ipynb",
+      "execution": "CPU demo executed in local Jupyter"
+    },
+    {
+      "file": "notebooks/07_audio_reactive_montage.ipynb",
+      "title": "Audio-reactive montage",
+      "colab": "https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/07_audio_reactive_montage.ipynb",
+      "execution": "CPU demo executed in local Jupyter"
+    },
+    {
+      "file": "notebooks/08_color_match_and_lut.ipynb",
+      "title": "Color match and export a LUT",
+      "colab": "https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/08_color_match_and_lut.ipynb",
+      "execution": "CPU demo executed in local Jupyter"
+    },
+    {
+      "file": "notebooks/09_background_removal_cpu.ipynb",
+      "title": "Background removal on CPU",
+      "colab": "https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/09_background_removal_cpu.ipynb",
+      "execution": "CPU demo executed in local Jupyter"
+    },
+    {
+      "file": "notebooks/10_ace_step_music.ipynb",
+      "title": "ACE-Step music sketches",
+      "colab": "https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/10_ace_step_music.ipynb",
+      "execution": "Model execution not performed"
+    },
+    {
+      "file": "notebooks/11_depth_maps.ipynb",
+      "title": "Depth maps for image workflows",
+      "colab": "https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/11_depth_maps.ipynb",
+      "execution": "Model execution not performed"
+    }
+  ],
+  "comfyui": [
+    {
+      "file": "workflows/comfyui/flux_schnell_full_text_to_image.json",
+      "origin": "Comfy Org template",
+      "execution": "Structure/source checked; runtime not run",
+      "models": [
+        "ae.safetensors",
+        "clip_l.safetensors",
+        "t5xxl_fp16.safetensors",
+        "flux1-schnell.safetensors"
+      ]
+    },
+    {
+      "file": "workflows/comfyui/image_qwen_image.json",
+      "origin": "Comfy Org template",
+      "execution": "Structure/source checked; runtime not run",
+      "models": [
+        "qwen_image_vae.safetensors",
+        "qwen_2.5_vl_7b_fp8_scaled.safetensors",
+        "qwen_image_fp8_e4m3fn.safetensors",
+        "Qwen-Image-Lightning-8steps-V1.0.safetensors"
+      ]
+    },
+    {
+      "file": "workflows/comfyui/image_qwen_image_edit_2511.json",
+      "origin": "Comfy Org template",
+      "execution": "Structure/source checked; runtime not run",
+      "models": [
+        "qwen_2.5_vl_7b_fp8_scaled.safetensors",
+        "qwen_image_vae.safetensors",
+        "Qwen-Image-Edit-2511-Lightning-4steps-V1.0-bf16.safetensors",
+        "qwen_image_edit_2511_fp8mixed.safetensors"
+      ]
+    },
+    {
+      "file": "workflows/comfyui/image_qwen_image_layered.json",
+      "origin": "Comfy Org template",
+      "execution": "Structure/source checked; runtime not run",
+      "models": [
+        "qwen_2.5_vl_7b_fp8_scaled.safetensors",
+        "qwen_image_layered_vae.safetensors",
+        "qwen_image_layered_bf16.safetensors"
+      ]
+    },
+    {
+      "file": "workflows/comfyui/video_wan2_2_5B_ti2v.json",
+      "origin": "Comfy Org template",
+      "execution": "Structure/source checked; runtime not run",
+      "models": [
+        "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "wan2.2_ti2v_5B_fp16.safetensors",
+        "wan2.2_vae.safetensors"
+      ]
+    },
+    {
+      "file": "workflows/comfyui/video_wan2_2_14B_flf2v.json",
+      "origin": "Comfy Org template",
+      "execution": "Structure/source checked; runtime not run",
+      "models": [
+        "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "wan2.2_i2v_high_noise_14B_fp8_scaled.safetensors",
+        "wan2.2_i2v_low_noise_14B_fp8_scaled.safetensors",
+        "wan_2.1_vae.safetensors",
+        "wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors",
+        "wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors"
+      ]
+    },
+    {
+      "file": "workflows/comfyui/video_wan_vace_14B_v2v.json",
+      "origin": "Comfy Org template",
+      "execution": "Structure/source checked; runtime not run",
+      "models": [
+        "wan2.1_vace_1.3B_fp16.safetensors",
+        "Wan21_CausVid_bidirect2_T2V_1_3B_lora_rank32.safetensors",
+        "umt5_xxl_fp16.safetensors",
+        "wan_2.1_vae.safetensors",
+        "wan2.1_vace_14B_fp16.safetensors",
+        "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "Wan21_CausVid_14B_T2V_lora_rank32.safetensors"
+      ]
+    },
+    {
+      "file": "workflows/comfyui/video_wan_vace_outpainting.json",
+      "origin": "Comfy Org template",
+      "execution": "Structure/source checked; runtime not run",
+      "models": [
+        "wan2.1_vace_1.3B_fp16.safetensors",
+        "Wan21_CausVid_bidirect2_T2V_1_3B_lora_rank32.safetensors",
+        "umt5_xxl_fp16.safetensors",
+        "wan_2.1_vae.safetensors",
+        "wan2.1_vace_14B_fp16.safetensors",
+        "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "Wan21_CausVid_14B_T2V_lora_rank32.safetensors"
+      ]
+    },
+    {
+      "file": "workflows/comfyui/utility-gan_upscaler.json",
+      "origin": "Comfy Org template",
+      "execution": "Structure/source checked; runtime not run",
+      "models": [
+        "RealESRGAN_x4plus.safetensors"
+      ]
+    },
+    {
+      "file": "workflows/comfyui/utility_birefnet_remove_background.json",
+      "origin": "Comfy Org template",
+      "execution": "Structure/source checked; runtime not run",
+      "models": [
+        "birefnet.safetensors"
+      ]
+    },
+    {
+      "file": "workflows/comfyui/audio_ace_step_1_t2a_instrumentals.json",
+      "origin": "Comfy Org template",
+      "execution": "Structure/source checked; runtime not run",
+      "models": [
+        "ace_step_v1_3.5b.safetensors"
+      ]
+    },
+    {
+      "file": "workflows/comfyui/audio_ace_step_1_t2a_song.json",
+      "origin": "Comfy Org template",
+      "execution": "Structure/source checked; runtime not run",
+      "models": [
+        "ace_step_v1_3.5b.safetensors"
+      ]
+    },
+    {
+      "file": "workflows/comfyui/audio_ace_step_1_m2m_editing.json",
+      "origin": "Comfy Org template",
+      "execution": "Structure/source checked; runtime not run",
+      "models": [
+        "ace_step_v1_3.5b.safetensors"
+      ]
+    },
+    {
+      "file": "workflows/comfyui/image_marigold_v2_depth_estimation.json",
+      "origin": "Comfy Org template",
+      "execution": "Structure/source checked; runtime not run",
+      "models": [
+        "qwen_image_edit_2509_int8_convrot.safetensors",
+        "marigold_v2_depth_log_stage2.safetensors",
+        "marigold_v2_depth_conditioning.safetensors",
+        "marigold_v2_depth_log_stage2_vae.safetensors"
+      ]
+    },
+    {
+      "file": "workflows/comfyui/image_marigold_v2_surface_normal_estimation.json",
+      "origin": "Comfy Org template",
+      "execution": "Structure/source checked; runtime not run",
+      "models": [
+        "qwen_image_edit_2509_int8_convrot.safetensors",
+        "marigold_v2_normals.safetensors",
+        "marigold_v2_normals_conditioning.safetensors",
+        "marigold_v2_normals_vae.safetensors"
+      ]
+    },
+    {
+      "file": "workflows/comfyui/image_qwen_image_edit_2509_relight.json",
+      "origin": "Comfy Org template",
+      "execution": "Structure/source checked; runtime not run",
+      "models": [
+        "qwen_image_vae.safetensors",
+        "qwen_2.5_vl_7b_fp8_scaled.safetensors",
+        "qwen_image_edit_2509_fp8_e4m3fn.safetensors",
+        "Qwen-Image-Edit-2509-Lightning-4steps-V1.0-bf16.safetensors",
+        "Qwen-Image-Edit-2509-Relight.safetensors"
+      ]
+    },
+    {
+      "file": "workflows/comfyui/basic_mask_operations_and_compositing.json",
+      "origin": "Comfy Org template",
+      "execution": "Structure/source checked; runtime not run",
+      "models": []
+    },
+    {
+      "file": "workflows/comfyui/utility_video_frame_interpolation.json",
+      "origin": "Comfy Org template",
+      "execution": "Structure/source checked; runtime not run",
+      "models": [
+        "film_net_fp16.safetensors"
+      ]
+    },
+    {
+      "file": "workflows/comfyui/video_wan_vace_14B_ref2v.json",
+      "origin": "Comfy Org template",
+      "execution": "Structure/source checked; runtime not run",
+      "models": [
+        "wan2.1_vace_1.3B_fp16.safetensors",
+        "Wan21_CausVid_bidirect2_T2V_1_3B_lora_rank32.safetensors",
+        "umt5_xxl_fp16.safetensors",
+        "wan_2.1_vae.safetensors",
+        "wan2.1_vace_14B_fp16.safetensors",
+        "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "Wan21_CausVid_14B_T2V_lora_rank32.safetensors"
+      ]
+    },
+    {
+      "file": "workflows/comfyui/product_cutout_composite.json",
+      "origin": "Magic Hour wiring with Comfy Org node UI records",
+      "execution": "Structure/source checked; runtime not run",
+      "models": []
+    }
+  ]
+}

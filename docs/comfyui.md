@@ -8,7 +8,9 @@
 4. Replace all sample inputs. A JSON graph does not contain its example media. Use your own image/video, or an example you have permission to use.
 5. Start with one short output and one active save branch. Inspect the generated result before making a batch.
 
-The included graphs use built-in ComfyUI nodes at the recorded source snapshot, including built-in subgraphs. Installing the Magic Hour API nodes is unnecessary. If a node is missing, first check the ComfyUI/frontend versions; do not install an unrelated custom-node pack just because a similar node name appears in a search.
+All twenty included graphs use built-in ComfyUI nodes at the recorded source snapshot, including built-in subgraphs. Installing the Magic Hour API nodes is unnecessary. If a node is missing, first check the ComfyUI/frontend versions; do not install an unrelated custom-node pack just because a similar node name appears in a search.
+
+The mask-operations and product-composite graphs need no model. The native FILM interpolation graph uses `models/frame_interpolation/`; it does not require older VFI or VHS custom-node packs. The two Marigold graphs include newer core nodes, so older stable installations may need an update. See [hardware choices](hardware.md).
 
 ## Model files and memory
 

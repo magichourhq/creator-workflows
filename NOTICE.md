@@ -4,12 +4,14 @@ Magic Hour authors the original notebooks and documentation under the root MIT l
 
 ## ComfyUI graphs
 
-The ten JSON graphs originate in [Comfy-Org/workflow_templates](https://github.com/Comfy-Org/workflow_templates/tree/97181282ce2832175ca70e76b5c355c013e3a9a8/templates), revision `97181282ce2832175ca70e76b5c355c013e3a9a8`. Copyright (c) 2023-present Comfy Org. The full permission notice is retained in [licenses/Comfy-Org-MIT.txt](licenses/Comfy-Org-MIT.txt). Names and credits inside the examples are retained.
+Nineteen JSON graphs originate in [Comfy-Org/workflow_templates](https://github.com/Comfy-Org/workflow_templates/tree/97181282ce2832175ca70e76b5c355c013e3a9a8/templates), revision `97181282ce2832175ca70e76b5c355c013e3a9a8`. Copyright (c) 2023-present Comfy Org. The full permission notice is retained in [licenses/Comfy-Org-MIT.txt](licenses/Comfy-Org-MIT.txt). Names and credits inside the examples are retained.
 
 Changes to the selected examples:
 
 - Qwen edit and layered graphs: the shared Qwen encoder's model URL now points to the Qwen repack rather than the HunyuanVideo repack. Both original files have the same published LFS SHA-256, `cb5636d852a0ea6a9075ab1bef496c0db7aef13c02350571e388aea959c5c0b4`. This changes the download location, not the encoder bytes.
-- VACE video-to-video and outpaint graphs: CausVid LoRA nodes are bypassed and labeled. The exact LoRA weight license was not established. Sampling settings otherwise remain upstream defaults; baseline quality/speed has not been measured after bypassing.
+- VACE video-to-video, outpaint, and reference-to-video graphs: CausVid LoRA nodes are bypassed and labeled. The exact LoRA weight license was not established. Video-to-video/outpaint sampling settings retain upstream defaults; baseline quality/speed has not been measured after bypassing.
+- The new VACE reference-to-video graph uses 32 steps and CFG 5 for the LoRA-free baseline. Its output quality has not been measured.
+- `product_cutout_composite.json` is original Magic Hour wiring built from core nodes; standard node UI records are adapted from the credited Comfy Org mask example.
 - Text file trailing newlines may be normalized. No source image, video, or model binary is copied into the graph bundle.
 
 [source-manifest.json](docs/source-manifest.json) records each original path, Git blob SHA, local file hash, and modification. ComfyUI itself is GPL-3.0; its runtime is not bundled here. Do not assume a graph's MIT license applies to its runtime or models.
@@ -19,6 +21,10 @@ Changes to the selected examples:
 - Pillow supplies image operations. It retains its HPND-style license.
 - FFmpeg supplies local encode/decode and subtitle rendering. The executable is not redistributed here; its configured build and codecs determine its applicable terms.
 - Hugging Face Diffusers and Transformers, and Qwen and Wan model repositories, publish their own notices and terms. The generation notebooks use the model revisions recorded in their cells and [model-manifest.json](docs/model-manifest.json).
+- U²-NetP supplies compact segmentation through ONNX Runtime. Its ONNX download is maintained by Daniel Gatis/rembg; the notebook cites upstream and records the verified model hash. No upstream runtime code is bundled.
+- ACE-Step v1 supplies music generation. Its Python source and model revisions are pinned in Notebook 10; ACE-Step 1.5 is a separate upstream implementation.
+- Depth Anything V2 Small supplies relative depth through Transformers. Small is selected explicitly; other model sizes can have different licenses.
+- Marigold v2 supplies the imported depth/normal graphs; dx8152 supplies the relighting adapter used in the Qwen example; Google Research FILM supplies interpolation through the Comfy Org repack. See the manifest for model cards and notices.
 - OpenAI Whisper provides MIT-licensed transcription code and weights. The notebook installs the official `openai-whisper` distribution.
 
 The original notebook wrappers were written for this collection against public project documentation. Private notebooks, internal forks, model optimizations, customer data, personal outputs, and internal source links are not distributed. Example visuals in `examples/` come from our synthetic CPU demos and are covered by the root MIT license.

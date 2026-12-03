@@ -83,6 +83,96 @@
       "license": "MIT",
       "changes": "Trailing newline may be normalized; graph content unchanged.",
       "local_sha256": "8f02ed40fe2cd553c738ce39de73b088e6be8cc0a0ab7a755bcb7c27c66f92be"
+    },
+    {
+      "file": "workflows/comfyui/audio_ace_step_1_t2a_instrumentals.json",
+      "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/audio_ace_step_1_t2a_instrumentals.json",
+      "upstream_git_blob": "6022631f952ded75f39302d3589c2680a61f0497",
+      "license": "MIT",
+      "changes": "JSON formatting normalized; graph content unchanged.",
+      "local_sha256": "055bc784a9de4b3e400be8210ea2bf776561bc62f6601fb0a8ed06d6be12f983",
+      "added_date": "2026-12-03"
+    },
+    {
+      "file": "workflows/comfyui/audio_ace_step_1_t2a_song.json",
+      "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/audio_ace_step_1_t2a_song.json",
+      "upstream_git_blob": "560048b08401fa0d80a93a17b5f6b214d2b10a75",
+      "license": "MIT",
+      "changes": "JSON formatting normalized; graph content unchanged.",
+      "local_sha256": "73f6236024be7c95a670f92b61dbacb2a17acf60f281b267d90fec9b96ec428c",
+      "added_date": "2026-12-03"
+    },
+    {
+      "file": "workflows/comfyui/audio_ace_step_1_m2m_editing.json",
+      "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/audio_ace_step_1_m2m_editing.json",
+      "upstream_git_blob": "da7cb5ae303a29c347965291fc5e89b46fb8a75c",
+      "license": "MIT",
+      "changes": "JSON formatting normalized; graph content unchanged.",
+      "local_sha256": "4c831e4f28d9f88939364145408dbb8ef21a2ab16ba42ddee03382977f172cfd",
+      "added_date": "2026-12-03"
+    },
+    {
+      "file": "workflows/comfyui/image_marigold_v2_depth_estimation.json",
+      "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/image_marigold_v2_depth_estimation.json",
+      "upstream_git_blob": "beb165c5c8d2ec3ba4caa844e4f01c50b078cb84",
+      "license": "MIT",
+      "changes": "JSON formatting normalized; graph content unchanged.",
+      "local_sha256": "6a3a5f1fc5d12af21eb09e2a61cdd2800035c307943022a481eb1f72122a540b",
+      "added_date": "2026-12-03"
+    },
+    {
+      "file": "workflows/comfyui/image_marigold_v2_surface_normal_estimation.json",
+      "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/image_marigold_v2_surface_normal_estimation.json",
+      "upstream_git_blob": "5d12276a09312d3a172adcf7c00a77905ddf24d7",
+      "license": "MIT",
+      "changes": "JSON formatting normalized; graph content unchanged.",
+      "local_sha256": "1c587b14cd742434759fd4ebed291dc696cf949ca820f84d502d97d0c9851c99",
+      "added_date": "2026-12-03"
+    },
+    {
+      "file": "workflows/comfyui/image_qwen_image_edit_2509_relight.json",
+      "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/image_qwen_image_edit_2509_relight.json",
+      "upstream_git_blob": "ce7a4723da2afb09dd2fc839e49e49e4e3631e48",
+      "license": "MIT",
+      "changes": "JSON formatting normalized; graph content unchanged.",
+      "local_sha256": "010dd4263559a6a8a5f5303bcd6ff71cfdee4a28127a9f610adad52296023e66",
+      "added_date": "2026-12-03"
+    },
+    {
+      "file": "workflows/comfyui/basic_mask_operations_and_compositing.json",
+      "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/basic_mask_operations_and_compositing.json",
+      "upstream_git_blob": "50a65db42a60b52bb6a23abe196642c39f16604b",
+      "license": "MIT",
+      "changes": "JSON formatting normalized; graph content unchanged.",
+      "local_sha256": "805bd8860fda4ce0e04aab246b12f369786c4b8ac58c11b51c5e21d21ce3ed17",
+      "added_date": "2026-12-03"
+    },
+    {
+      "file": "workflows/comfyui/utility_video_frame_interpolation.json",
+      "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/utility_video_frame_interpolation.json",
+      "upstream_git_blob": "f5dd858a3fd6d6834ff8ed88bb6472c0f1f8e1c8",
+      "license": "MIT",
+      "changes": "JSON formatting normalized; graph content unchanged.",
+      "local_sha256": "2b5da034c8849b5cbc5e300201d9a849937c2573a1c4565ca4ff325397548ec7",
+      "added_date": "2026-12-03"
+    },
+    {
+      "file": "workflows/comfyui/video_wan_vace_14B_ref2v.json",
+      "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/video_wan_vace_14B_ref2v.json",
+      "upstream_git_blob": "f0ac4f485f16bbfada4d2d033cc4613d8f5b6c54",
+      "license": "MIT",
+      "changes": "CausVid nodes bypassed and labeled; KSampler set to 32 steps and CFG 5 for a baseline without the fast LoRA. Baseline quality not measured.",
+      "local_sha256": "665a5b47c3e1080459473c26dc358ddced6872d83721990b6c86e4b8eeb7d0d1",
+      "added_date": "2026-12-03"
+    },
+    {
+      "file": "workflows/comfyui/product_cutout_composite.json",
+      "upstream": "Original Magic Hour composition; node UI records adapted from basic_mask_operations_and_compositing.json",
+      "upstream_git_blob": null,
+      "license": "MIT",
+      "changes": "Original five-node alpha compositing pipeline and setup note. Upstream node UI records remain covered by Comfy Org MIT notice.",
+      "local_sha256": "6d4872d3e9a05470f3eb5f1a1219ff8cea676469726623913ebc857f8a1cfa97",
+      "added_date": "2026-12-03"
     }
   ]
 }

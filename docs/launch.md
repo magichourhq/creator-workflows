@@ -1,18 +1,18 @@
 # Launch drafts
 
-These are drafts for a person to review and post. Nothing has been submitted. The collection is early: two CPU demos are executed locally; GPU workflows and model transcription remain previews. Do not present the full collection as end-to-end GPU tested.
+These are drafts for a person to review and post. Nothing has been submitted. The collection is early: six CPU demos are executed locally, including compact background-removal inference; GPU workflows and model transcription remain previews. Do not present the full collection as end-to-end GPU tested.
 
 ## Reddit draft
 
-Title: **We put together 10 ComfyUI graphs and 5 Colab notebooks for image and video workflows**
+Title: **We put together 20 ComfyUI graphs and 11 Colab notebooks for image, video, and music workflows**
 
 I'm Runbo, one of the founders of Magic Hour. We put together a small public collection for people who want to make things with local models and notebooks.
 
-It has Qwen editing and layers, Wan image-to-video and first/last-frame transitions, VACE restyling and outpainting, background removal, and video upscaling. There are also notebooks for reference sheets, a clip/poster/GIF export pack, Qwen editing, Wan generation, and Whisper subtitles.
+It has Qwen editing and layers, Wan image-to-video and first/last-frame transitions, VACE restyling and outpainting, background removal, and video upscaling. It also includes music sketches and editing, depth/normal maps, relighting, interpolation, masks, CPU background removal, color matching with LUT export, and an audio-reactive montage. Six walkthroughs connect the files into finished projects.
 
-The ComfyUI graphs come from Comfy Org's MIT-licensed examples. We've kept the credits and linked the exact source revision. The notebooks are small wrappers with inputs, outputs, and setup instructions.
+Nineteen ComfyUI graphs come from Comfy Org's MIT-licensed examples; one is our small product-compositing pipeline. We've kept the credits and linked the exact source revision. The notebooks are small wrappers with inputs, outputs, and setup instructions.
 
-No Magic Hour account or API key is needed. You still need the models and suitable compute. The two CPU demos have been run; the GPU recipes are labeled previews. We haven't tested every GPU configuration or measured output quality across all of them.
+No Magic Hour account or API key is needed. You still need the models and suitable compute. Six CPU demos have been run, including actual U²-NetP inference; the GPU recipes are labeled previews. We haven't tested every GPU configuration or measured output quality across all of them.
 
 Repo: https://github.com/magichourhq/creator-workflows
 
@@ -30,7 +30,7 @@ Optional first comment:
 
 I'm a cofounder of Magic Hour. We put this together to make a few image and video tasks easier to start: edit an image, animate it, work with layers, prepare references, and finish a short clip.
 
-The graphs are credited Comfy Org examples at a pinned revision. The notebooks are small original wrappers. No Magic Hour account or API key is needed. The docs say which CPU demos actually ran and which model workflows remain previews.
+The imported graphs are credited Comfy Org examples at a pinned revision; one small graph has original product-compositing wiring. The notebooks are small original wrappers. No Magic Hour account or API key is needed. The docs say which CPU demos actually ran and which model workflows remain previews.
 
 I'd be interested in feedback on the setup instructions and which workflows people have trouble reproducing.
 

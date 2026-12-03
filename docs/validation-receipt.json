@@ -41,34 +41,93 @@
       "schema": "passed",
       "syntax": "passed",
       "execution": "Model execution not performed"
+    },
+    {
+      "file": "notebooks/06_masks_and_composites.ipynb",
+      "schema": "passed",
+      "syntax": "passed",
+      "sha256": "c45eea44a2717710aa3e7229405ccba0d69cbaf0635c718875988550e9121431",
+      "execution": "CPU demo executed in local Jupyter"
+    },
+    {
+      "file": "notebooks/07_audio_reactive_montage.ipynb",
+      "schema": "passed",
+      "syntax": "passed",
+      "sha256": "2c62d4f76430290778f564ddeae5e790bace32023fc7a0aa1f150d0075dbf93a",
+      "execution": "CPU demo executed in local Jupyter"
+    },
+    {
+      "file": "notebooks/08_color_match_and_lut.ipynb",
+      "schema": "passed",
+      "syntax": "passed",
+      "sha256": "310dab1d95bebfac1eb00680aae4fd95016306a2926654d9abf1493249d0c1c6",
+      "execution": "CPU demo executed in local Jupyter"
+    },
+    {
+      "file": "notebooks/09_background_removal_cpu.ipynb",
+      "schema": "passed",
+      "syntax": "passed",
+      "sha256": "f2ba0955228ae2a9e6f9a11d15be3ca6cf5ee877a03f1fcdbe41f3d6a63510ef",
+      "execution": "CPU demo executed in local Jupyter"
+    },
+    {
+      "file": "notebooks/10_ace_step_music.ipynb",
+      "schema": "passed",
+      "syntax": "passed",
+      "sha256": "ddccfb8dfd7dff848016cabf016d596cb9f9612d53b65383103fb080642379fd",
+      "execution": "Model execution not performed"
+    },
+    {
+      "file": "notebooks/11_depth_maps.ipynb",
+      "schema": "passed",
+      "syntax": "passed",
+      "sha256": "86ce4d97400ae7949ce12b9ff3ce2543cb4c11fe2bf5dfa3cf3bac2a048d5052",
+      "execution": "Model execution not performed"
     }
   ],
   "graphs": {
-    "count": 10,
-    "json_connections": "passed, including subgraphs",
+    "count": 20,
+    "json_connections": "passed including origin/target port references through embedded subgraphs",
     "runtime_import": "not performed",
     "gpu_inference": "not performed",
     "node_source_identifiers": {
-      "checked": 55,
-      "found": 55,
+      "checked": 84,
+      "found": 84,
       "comfyui_revision": "84cae57637451eb1f5001605fb502ea823167b80"
-    }
+    },
+    "connections_checked": 512
   },
   "model_download_links": {
-    "checked": 28,
-    "http_head_200": 28,
+    "checked": 41,
+    "http_head_200": 41,
     "weights_downloaded": false
   },
   "examples": {
     "delivery-poster.jpg": "1201be78c27c062636838f1abb0be1e227f02a1f49aed274073946281cf569f3",
     "storyboard-demo.png": "96f7a9a0925a9c0c917c596d315123a0911985500deee01bfe913972228de291",
     "delivery-preview.gif": "eb0c6b09fbd49a3bc998331625f0639aee6fcf2031ef8bad9d184cfb925da2b9",
-    "delivery-demo.mp4": "aa7b63cc5a6628db9e0bbc4cde2567e1cc08db5d86be5c9807490ebdbac652f0"
+    "delivery-demo.mp4": "aa7b63cc5a6628db9e0bbc4cde2567e1cc08db5d86be5c9807490ebdbac652f0",
+    "montage-demo.mp4": "a84e7ae47f66042488a75a23010d7dc74a01eeaa8d6b7fd8e1408e04260b1fcd",
+    "montage-poster.jpg": "a3a6a390e2dcb88ea3f76d8ccf9a61a87913974594a81aa2eda10715be8ecc96",
+    "background-removal-demo.png": "c5c2520d92ce4aecae5be3c780850dc690152a7441357af075ad026cb25f935f",
+    "masks-demo.png": "4015c1e0a84e2cf3c63d318231a1fcecda87689d72c634493119cb0a2629cd0d",
+    "color-match-demo.png": "59d8d01aae39eab4738651b99d98f5fc65e29a9a8c2e011d392c30b0e8bf5e96"
   },
   "limits": [
     "Colab hosted upload/download controls untested",
     "No fresh GPU or Whisper model execution",
     "No GPU output quality, memory fit or timing measurements",
-    "Graph source checks do not prove runtime import or inference"
-  ]
+    "Graph source checks do not prove runtime import or inference",
+    "ACE-Step, Depth Anything, Marigold, relighting and interpolation model inference not performed; no fresh ComfyUI runtime import"
+  ],
+  "expansion_date_utc": "2026-12-03",
+  "cpu_model_inference": {
+    "model": "U2-NetP ONNX",
+    "input": "original synthetic product drawing",
+    "provider": "CPUExecutionProvider",
+    "runtime": "onnxruntime 1.24.4",
+    "model_downloaded_in_validation": true,
+    "weights_redistributed": false,
+    "model_sha256": "309c8469258dda742793dce0ebea8e6dd393174f89934733ecc8b14c76f4ddd8"
+  }
 }
