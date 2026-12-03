@@ -78,7 +78,7 @@ Use the named x4 model and begin with a short source clip. Compare faces, fine t
 
 **Input:** audio or video. **Output:** editable SRT/VTT and transcript files. [Whisper notebook](../notebooks/05_whisper_subtitles.ipynb).
 
-Start with a short clip and the base model. Set the language if automatic detection is wrong. Correct names, punctuation, and timing by listening to the original. Upload the corrected SRT with the same clip to Notebook 02 for burned-in captions. Notebook 02 does not generate or translate speech.
+Start with a short clip and the default English tiny.en CPU model. Set the language if automatic detection is wrong. Correct names, punctuation, and timing by listening to the original. Upload the corrected SRT with the same clip to Notebook 02 for burned-in captions. Notebook 02 does not generate or translate speech.
 
 ## 14. Prepare a precise edit region
 
@@ -132,7 +132,7 @@ Replace LoadAudio and the example text. This graph encodes the complete audio in
 
 **Input:** an image. **Output:** depth or normal estimate. [Depth Small notebook](../notebooks/11_depth_maps.ipynb) · [Marigold depth](../workflows/comfyui/image_marigold_v2_depth_estimation.json) · [Marigold normals](../workflows/comfyui/image_marigold_v2_surface_normal_estimation.json).
 
-The notebook selects the Apache-2.0 Small model explicitly. It exports raw relative predictions, a normalized 16-bit PNG, and previews. Marigold uses a different Qwen-based model stack; it is not the same small CPU path. Inspect edges, reflections, sky, and transparent materials. Map conventions and normalization must match a downstream control model; neither a colorized depth preview nor a surface-normal image is interchangeable with any arbitrary ControlNet input.
+The notebook selects the Apache-2.0 Small FP32 ONNX model explicitly and runs on CPU. It exports raw relative predictions, a normalized 16-bit PNG, and previews. Its documented contain/pad preprocessing differs from the upstream aspect-preserving resize. Marigold uses a different Qwen-based model stack; it is not the same small CPU path. Inspect edges, reflections, sky, and transparent materials. Map conventions and normalization must match a downstream control model; neither a colorized depth preview nor a surface-normal image is interchangeable with any arbitrary ControlNet input.
 
 ## 23. Generate a lighting variation
 
@@ -151,6 +151,12 @@ This version uses recent ComfyUI core nodes, not the older third-party VFI/VHS p
 **Input:** reference image, prompt, selected model branch. **Output:** generated video. [VACE reference-to-video](../workflows/comfyui/video_wan_vace_14B_ref2v.json).
 
 Despite the upstream filename, this example includes separate **1.3B and 14B branches**; inspect which is active before downloading weights. Replace all reference images. CausVid adapters are bypassed, and this copy uses 32 steps/CFG 5 as an unmeasured baseline. Compare the result's subject and scene across every frame. The reference guides generation but does not guarantee identity or product fidelity.
+
+## New CPU finishing paths
+
+[12 Shot/keyframe pack](../notebooks/12_shot_and_keyframe_pack.ipynb), [13 silent video loops](../notebooks/13_video_loops.ipynb), [14 audio cleanup/loudness](../notebooks/14_audio_cleanup.ipynb), [15 tiled Real-ESRGAN CPU](../notebooks/15_image_upscale_cpu.ipynb), and [16 social image framing](../notebooks/16_social_image_pack.ipynb) include local execution examples. Start with their built-in demos and keep the exported manifest. [Starter kits](../START_HERE.md) connect these outputs to the next step.
+
+[Eight newer graph guides](advanced-graphs.md) explain Klein, regional inpainting, control maps, multi-angle, ACE-Step 1.5, and Wan Fun. These remain runtime/inference previews.
 
 ## Further reading
 

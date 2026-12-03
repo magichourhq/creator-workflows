@@ -57,4 +57,4 @@ These sequences connect the notebooks and graphs around a finished output. Start
 3. Upload the corrected SRT and the same clip to Notebook 02. Caption times refer to the beginning of that clip.
 4. Review the burned-in result, especially first/last captions and text near edges. Retain editable SRT/VTT alongside the MP4.
 
-**Final files:** editable captions/transcript, captioned MP4, poster, GIF. **Check:** audio/video synchronization and caption accuracy. Whisper model execution remains unverified in this collection.
+**Final files:** editable captions/transcript, captioned MP4, poster, GIF. **Check:** audio/video synchronization and caption accuracy. The default English tiny.en CPU path has an actual synthetic-narration inference receipt. Hosted Colab controls and arbitrary-language/speech accuracy remain separate checks.

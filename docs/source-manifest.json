@@ -9,88 +9,88 @@
       "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/flux_schnell_full_text_to_image.json",
       "upstream_git_blob": "83e75cb8d80e554dce2c28253ef1aa0bb9a5e7af",
       "license": "MIT",
-      "changes": "Trailing newline may be normalized; graph content unchanged.",
-      "local_sha256": "d1149160a1ef824bafe37b604d5b89ca3907bcb70203ba1e877d23c796af1121"
+      "changes": "Trailing newline may be normalized; graph content unchanged. Model metadata download URLs pinned to the recorded revisions; graph wiring unchanged. Matching model links in embedded prose notes pinned as well.",
+      "local_sha256": "b24017fbd5229140426d8739f3b596ad5f1695d652fa1e892403c77c562ac0cc"
     },
     {
       "file": "workflows/comfyui/image_qwen_image.json",
       "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/image_qwen_image.json",
       "upstream_git_blob": "111e41ceeb115d39adc2ca4156424cc1186fbe6e",
       "license": "MIT",
-      "changes": "Trailing newline may be normalized; graph content unchanged.",
-      "local_sha256": "9f48ad83dd117c853cd8d717cd67e20a809167f57cd4cca3c33b85f7a80e634f"
+      "changes": "Trailing newline may be normalized; graph content unchanged. Model metadata download URLs pinned to the recorded revisions; graph wiring unchanged. Matching model links in embedded prose notes pinned as well.",
+      "local_sha256": "bed4d8c8a6b4f7d6844776ddc72a9c08a26df862ac88140960410f4955e05d01"
     },
     {
       "file": "workflows/comfyui/image_qwen_image_edit_2511.json",
       "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/image_qwen_image_edit_2511.json",
       "upstream_git_blob": "0df10dac1bdb9a5f63f24134c70f6daee47af275",
       "license": "MIT",
-      "changes": "Shared Qwen encoder URL points to the byte-identical file in the Qwen repository.",
-      "local_sha256": "2fa711c32f1074c3f94556d33781d65ef5d0c0bbce4b7c89cb999d3f23d455cd"
+      "changes": "Shared Qwen encoder URL points to the byte-identical file in the Qwen repository. Model metadata download URLs pinned to the recorded revisions; graph wiring unchanged. Matching model links in embedded prose notes pinned as well.",
+      "local_sha256": "1ab13a42bb38f1e0ad86a0289d441a865a3c2302d3b290c13c07b9b629096a4d"
     },
     {
       "file": "workflows/comfyui/image_qwen_image_layered.json",
       "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/image_qwen_image_layered.json",
       "upstream_git_blob": "2be89af6cf9ab6e3326af1dfd382a5bf6510e9b7",
       "license": "MIT",
-      "changes": "Shared Qwen encoder URL points to the byte-identical file in the Qwen repository.",
-      "local_sha256": "541242535831c5be1f9c2b3698a1c9b67005a83b329362f54aae69d594440933"
+      "changes": "Shared Qwen encoder URL points to the byte-identical file in the Qwen repository. Model metadata download URLs pinned to the recorded revisions; graph wiring unchanged.",
+      "local_sha256": "f1bb93c8e32ef9aa21428718e5a99f316420c354ab2d33dd346518038393c682"
     },
     {
       "file": "workflows/comfyui/video_wan2_2_5B_ti2v.json",
       "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/video_wan2_2_5B_ti2v.json",
       "upstream_git_blob": "fb2a949eaaa9b83f04f94d345bebaef913529f4b",
       "license": "MIT",
-      "changes": "Trailing newline may be normalized; graph content unchanged.",
-      "local_sha256": "53241db4041f6d181f929281dfe9678a92802a4c10208b7d6230985d8c810b78"
+      "changes": "Trailing newline may be normalized; graph content unchanged. Model metadata download URLs pinned to the recorded revisions; graph wiring unchanged. Matching model links in embedded prose notes pinned as well.",
+      "local_sha256": "70e8ca0c0be8a7717f01d51020b120aeadbeb4e4eafdf7911084b7e06f66e56d"
     },
     {
       "file": "workflows/comfyui/video_wan2_2_14B_flf2v.json",
       "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/video_wan2_2_14B_flf2v.json",
       "upstream_git_blob": "0689ff3a0221e681ae4866e0a0ed1211ad27ec96",
       "license": "MIT",
-      "changes": "Trailing newline may be normalized; graph content unchanged.",
-      "local_sha256": "ff505004c8c5db85c6b0615321fa600dacf4d9e30b5b635cc24547294a00bdc4"
+      "changes": "Trailing newline may be normalized; graph content unchanged. Model metadata download URLs pinned to the recorded revisions; graph wiring unchanged. Matching model links in embedded prose notes pinned as well.",
+      "local_sha256": "0c349013b01cf256a0ebfc3e77ff977bb1e976e557a6ce2e2db5e59cffb3db0e"
     },
     {
       "file": "workflows/comfyui/video_wan_vace_14B_v2v.json",
       "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/video_wan_vace_14B_v2v.json",
       "upstream_git_blob": "c375945f20459840da50cb18e3f5cf5d220a3be4",
       "license": "MIT",
-      "changes": "CausVid LoRA nodes bypassed and labeled; their exact weight license was not established.",
-      "local_sha256": "36de0f1719f9f011d8b525934641e231454ab00834d6507a85e9c8d5f4322432"
+      "changes": "CausVid LoRA nodes bypassed and labeled; their exact weight license was not established. Model metadata download URLs pinned to the recorded revisions; graph wiring unchanged.",
+      "local_sha256": "68b37d06d26fd123628ec8552a47a92554f20ea71502e6ec57675c0a0a061206"
     },
     {
       "file": "workflows/comfyui/video_wan_vace_outpainting.json",
       "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/video_wan_vace_outpainting.json",
       "upstream_git_blob": "309f8a066098e4dd82f40e3308a1e2de33f1f00c",
       "license": "MIT",
-      "changes": "CausVid LoRA nodes bypassed and labeled; their exact weight license was not established.",
-      "local_sha256": "24be7653fd613d6d540b2db2eacd41b5c6b019b6cb9b0f599c368e1218f7fe50"
+      "changes": "CausVid LoRA nodes bypassed and labeled; their exact weight license was not established. Model metadata download URLs pinned to the recorded revisions; graph wiring unchanged.",
+      "local_sha256": "1302c3b2ebb5e97d06ccbf337b7dab380f678732aa3c136d98b1290a22e21794"
     },
     {
       "file": "workflows/comfyui/utility-gan_upscaler.json",
       "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/utility-gan_upscaler.json",
       "upstream_git_blob": "6bf599af945926b7999dafc8f7d65b18a1731acc",
       "license": "MIT",
-      "changes": "Trailing newline may be normalized; graph content unchanged.",
-      "local_sha256": "4230c122155c08946b2117d7e7c9b402c82a76be33f48d457d50db0173cd6779"
+      "changes": "Trailing newline may be normalized; graph content unchanged. Model metadata download URLs pinned to the recorded revisions; graph wiring unchanged.",
+      "local_sha256": "7083b78c7b8eb20f1ce59a97207c55ab328dd3a3954a2332e773e863ac26c156"
     },
     {
       "file": "workflows/comfyui/utility_birefnet_remove_background.json",
       "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/utility_birefnet_remove_background.json",
       "upstream_git_blob": "791a589be253748d8a7d41ac6d79c0a63307208d",
       "license": "MIT",
-      "changes": "Trailing newline may be normalized; graph content unchanged.",
-      "local_sha256": "8f02ed40fe2cd553c738ce39de73b088e6be8cc0a0ab7a755bcb7c27c66f92be"
+      "changes": "Trailing newline may be normalized; graph content unchanged. Model metadata download URLs pinned to the recorded revisions; graph wiring unchanged.",
+      "local_sha256": "28780e064f66ecc3d3a0f358ef1aedeababbd3f566a1cd60699b9c6d1ec9ac7f"
     },
     {
       "file": "workflows/comfyui/audio_ace_step_1_t2a_instrumentals.json",
       "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/audio_ace_step_1_t2a_instrumentals.json",
       "upstream_git_blob": "6022631f952ded75f39302d3589c2680a61f0497",
       "license": "MIT",
-      "changes": "JSON formatting normalized; graph content unchanged.",
-      "local_sha256": "055bc784a9de4b3e400be8210ea2bf776561bc62f6601fb0a8ed06d6be12f983",
+      "changes": "JSON formatting normalized; graph content unchanged. Model metadata download URLs pinned to the recorded revisions; graph wiring unchanged.",
+      "local_sha256": "a896c227b89a900194741f16c49085ea3496f1ee7503beae6e1f40b7867e36b0",
       "added_date": "2026-12-03"
     },
     {
@@ -98,8 +98,8 @@
       "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/audio_ace_step_1_t2a_song.json",
       "upstream_git_blob": "560048b08401fa0d80a93a17b5f6b214d2b10a75",
       "license": "MIT",
-      "changes": "JSON formatting normalized; graph content unchanged.",
-      "local_sha256": "73f6236024be7c95a670f92b61dbacb2a17acf60f281b267d90fec9b96ec428c",
+      "changes": "JSON formatting normalized; graph content unchanged. Model metadata download URLs pinned to the recorded revisions; graph wiring unchanged.",
+      "local_sha256": "cb861071ba593014f776736d04721e46b78a40dac36c98d78d2c07115b671c87",
       "added_date": "2026-12-03"
     },
     {
@@ -107,8 +107,8 @@
       "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/audio_ace_step_1_m2m_editing.json",
       "upstream_git_blob": "da7cb5ae303a29c347965291fc5e89b46fb8a75c",
       "license": "MIT",
-      "changes": "JSON formatting normalized; graph content unchanged.",
-      "local_sha256": "4c831e4f28d9f88939364145408dbb8ef21a2ab16ba42ddee03382977f172cfd",
+      "changes": "JSON formatting normalized; graph content unchanged. Model metadata download URLs pinned to the recorded revisions; graph wiring unchanged.",
+      "local_sha256": "ff355fc10c7b77f5b841b4191b2ba4c4d1aef2aa817f6fe6035f36f2752b08ce",
       "added_date": "2026-12-03"
     },
     {
@@ -116,8 +116,8 @@
       "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/image_marigold_v2_depth_estimation.json",
       "upstream_git_blob": "beb165c5c8d2ec3ba4caa844e4f01c50b078cb84",
       "license": "MIT",
-      "changes": "JSON formatting normalized; graph content unchanged.",
-      "local_sha256": "6a3a5f1fc5d12af21eb09e2a61cdd2800035c307943022a481eb1f72122a540b",
+      "changes": "JSON formatting normalized; graph content unchanged. Model metadata download URLs pinned to the recorded revisions; graph wiring unchanged.",
+      "local_sha256": "a459499adb136528684c05b9ec5a498bd4ab80a81063d2cced409ed6baeafad7",
       "added_date": "2026-12-03"
     },
     {
@@ -125,8 +125,8 @@
       "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/image_marigold_v2_surface_normal_estimation.json",
       "upstream_git_blob": "5d12276a09312d3a172adcf7c00a77905ddf24d7",
       "license": "MIT",
-      "changes": "JSON formatting normalized; graph content unchanged.",
-      "local_sha256": "1c587b14cd742434759fd4ebed291dc696cf949ca820f84d502d97d0c9851c99",
+      "changes": "JSON formatting normalized; graph content unchanged. Model metadata download URLs pinned to the recorded revisions; graph wiring unchanged.",
+      "local_sha256": "dff56b24c5a3ca4851239119664b4b21bb416850f4a391064a57d315c57c2b1e",
       "added_date": "2026-12-03"
     },
     {
@@ -134,8 +134,8 @@
       "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/image_qwen_image_edit_2509_relight.json",
       "upstream_git_blob": "ce7a4723da2afb09dd2fc839e49e49e4e3631e48",
       "license": "MIT",
-      "changes": "JSON formatting normalized; graph content unchanged.",
-      "local_sha256": "010dd4263559a6a8a5f5303bcd6ff71cfdee4a28127a9f610adad52296023e66",
+      "changes": "JSON formatting normalized; graph content unchanged. Model metadata download URLs pinned to the recorded revisions; graph wiring unchanged.",
+      "local_sha256": "7ba1ccb576394a2f2b4e315a8ffc280647e55ab0c4263410c68cbc328ba79716",
       "added_date": "2026-12-03"
     },
     {
@@ -152,8 +152,8 @@
       "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/utility_video_frame_interpolation.json",
       "upstream_git_blob": "f5dd858a3fd6d6834ff8ed88bb6472c0f1f8e1c8",
       "license": "MIT",
-      "changes": "JSON formatting normalized; graph content unchanged.",
-      "local_sha256": "2b5da034c8849b5cbc5e300201d9a849937c2573a1c4565ca4ff325397548ec7",
+      "changes": "JSON formatting normalized; graph content unchanged. Model metadata download URLs pinned to the recorded revisions; graph wiring unchanged.",
+      "local_sha256": "8bd1cc80facaa0005ffd7a31c14488ac5b2bacc193841e8abefee35dc0a3a703",
       "added_date": "2026-12-03"
     },
     {
@@ -161,8 +161,8 @@
       "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/video_wan_vace_14B_ref2v.json",
       "upstream_git_blob": "f0ac4f485f16bbfada4d2d033cc4613d8f5b6c54",
       "license": "MIT",
-      "changes": "CausVid nodes bypassed and labeled; KSampler set to 32 steps and CFG 5 for a baseline without the fast LoRA. Baseline quality not measured.",
-      "local_sha256": "665a5b47c3e1080459473c26dc358ddced6872d83721990b6c86e4b8eeb7d0d1",
+      "changes": "CausVid nodes bypassed and labeled; KSampler set to 32 steps and CFG 5 for a baseline without the fast LoRA. Baseline quality not measured. Model metadata download URLs pinned to the recorded revisions; graph wiring unchanged.",
+      "local_sha256": "f228795d40a747f32a049bb0e2e622dab8b193dc3b49f1bb103e64eee8c03175",
       "added_date": "2026-12-03"
     },
     {
@@ -173,6 +173,78 @@
       "changes": "Original five-node alpha compositing pipeline and setup note. Upstream node UI records remain covered by Comfy Org MIT notice.",
       "local_sha256": "6d4872d3e9a05470f3eb5f1a1219ff8cea676469726623913ebc857f8a1cfa97",
       "added_date": "2026-12-03"
+    },
+    {
+      "file": "workflows/comfyui/image_qwen_image_instantx_inpainting_controlnet.json",
+      "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/image_qwen_image_instantx_inpainting_controlnet.json",
+      "upstream_git_blob": "6ed795cf71dc4fb31d69ba5dd26cffc889d28106",
+      "license": "MIT",
+      "changes": "Model download URLs pinned to the recorded public repository revisions; JSON formatting normalized.",
+      "local_sha256": "452300db301916e516a6def931c60e5c0d7b70fb9d66cde4198b8b08dc50fd6f",
+      "added_date": "2026-12-02 America/Los_Angeles"
+    },
+    {
+      "file": "workflows/comfyui/image_qwen_image_union_control_lora.json",
+      "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/image_qwen_image_union_control_lora.json",
+      "upstream_git_blob": "0b06f0896390e36d2fba9f3dbdd048e7f797d06d",
+      "license": "MIT",
+      "changes": "Model download URLs pinned to the recorded public repository revisions; JSON formatting normalized.",
+      "local_sha256": "e549b87a2a83a0df5607e76b1e2545f936dc66f4c82d6abe9e02c94aa1f1a8be",
+      "added_date": "2026-12-02 America/Los_Angeles"
+    },
+    {
+      "file": "workflows/comfyui/template_qwen_multiangle.app.json",
+      "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/template_qwen_multiangle.app.json",
+      "upstream_git_blob": "22df0a84191b0fc92af3293292e10bc2e8e440e7",
+      "license": "MIT",
+      "changes": "Shared Qwen encoder points to the Qwen model family, matching the previously established byte-identical encoder. Original model/node authors retained. Model download URLs pinned to the recorded public repository revisions; JSON formatting normalized.",
+      "local_sha256": "cb9e77b4caf0a5c6b92b4f650ca72ad242ce03078db5407a22ab8f67e82a480a",
+      "added_date": "2026-12-02 America/Los_Angeles"
+    },
+    {
+      "file": "workflows/comfyui/audio_ace_step_1_5_split.json",
+      "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/audio_ace_step_1_5_split.json",
+      "upstream_git_blob": "402245d081dde8d6c37ffaf084e4e86b58436047",
+      "license": "MIT",
+      "changes": "Model download URLs pinned to the recorded public repository revisions; JSON formatting normalized.",
+      "local_sha256": "95d96bd7c22ff686742f12fcc851cae22aca95e03b4628838c4f9c2ae6928fcb",
+      "added_date": "2026-12-02 America/Los_Angeles"
+    },
+    {
+      "file": "workflows/comfyui/image_flux2_klein_text_to_image.json",
+      "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/image_flux2_klein_text_to_image.json",
+      "upstream_git_blob": "0c9c3ec5d6a088331fdd46ffa61c0e5b5f8270bf",
+      "license": "MIT",
+      "changes": "VAE and shared encoder links use the Apache-2.0 Klein model family. The Klein VAE serialization differs from the upstream dev-repack file; byte identity is not claimed. Inference not run. Model download URLs pinned to the recorded public repository revisions; JSON formatting normalized.",
+      "local_sha256": "045c3a82e6391833ea2f3d2f33c05dd6e211dd7dbd2ef7b51975d3b235384d88",
+      "added_date": "2026-12-02 America/Los_Angeles"
+    },
+    {
+      "file": "workflows/comfyui/image_flux2_klein_image_edit_4b_distilled.json",
+      "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/image_flux2_klein_image_edit_4b_distilled.json",
+      "upstream_git_blob": "cc441da343a78c45f2fc7708228ba6e61032766a",
+      "license": "MIT",
+      "changes": "VAE and shared encoder links use the Apache-2.0 Klein model family. The Klein VAE serialization differs from the upstream dev-repack file; byte identity is not claimed. Inference not run. Model download URLs pinned to the recorded public repository revisions; JSON formatting normalized.",
+      "local_sha256": "a74b9d1e860fe56e17389961a3e69820eaf669e3009bca21ab31bbf8f95517a8",
+      "added_date": "2026-12-02 America/Los_Angeles"
+    },
+    {
+      "file": "workflows/comfyui/video_wan2_2_5B_fun_control.json",
+      "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/video_wan2_2_5B_fun_control.json",
+      "upstream_git_blob": "8e4f26194349d96f48da765b72cdde30154d7f04",
+      "license": "MIT",
+      "changes": "Model download URLs pinned to the recorded public repository revisions; JSON formatting normalized.",
+      "local_sha256": "7df81fa9641fa1cd17c3e1eea03b055e0fc79ff1afc99de49ab03e8d9b999d2e",
+      "added_date": "2026-12-02 America/Los_Angeles"
+    },
+    {
+      "file": "workflows/comfyui/video_wan2_2_5B_fun_inpaint.json",
+      "upstream": "https://github.com/Comfy-Org/workflow_templates/blob/97181282ce2832175ca70e76b5c355c013e3a9a8/templates/video_wan2_2_5B_fun_inpaint.json",
+      "upstream_git_blob": "e6d6d30c4cacaa645bafc29fc371a0ed83fc3d83",
+      "license": "MIT",
+      "changes": "Model download URLs pinned to the recorded public repository revisions; JSON formatting normalized.",
+      "local_sha256": "9f4227a639f0030f91c6a23e5a3bc5a8db56633573b3cdbc04fd6da5999158fb",
+      "added_date": "2026-12-02 America/Los_Angeles"
     }
   ]
 }

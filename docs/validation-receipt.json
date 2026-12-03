@@ -37,10 +37,11 @@
     },
     {
       "file": "notebooks/05_whisper_subtitles.ipynb",
-      "sha256": "a54e8c59e1e9cb9562e55f45b80018ddbe809fa5928ea74540075b08c08155ed",
+      "sha256": "0d584b128dd6d7d74c5ed7005bc90e1fb2bac4a4ac8bb0af04721e57a069435c",
       "schema": "passed",
       "syntax": "passed",
-      "execution": "Model execution not performed"
+      "execution": "CPU demo executed in local Jupyter",
+      "wall_seconds": 2.278
     },
     {
       "file": "notebooks/06_masks_and_composites.ipynb",
@@ -65,10 +66,12 @@
     },
     {
       "file": "notebooks/09_background_removal_cpu.ipynb",
+      "sha256": "b788e5642b7364a922bcf3ddef528057163cfa8158839b42a9a4ca701575bf26",
+      "variant": "demo",
+      "input_asset": null,
+      "execution": "CPU demo executed in local Jupyter",
       "schema": "passed",
-      "syntax": "passed",
-      "sha256": "f2ba0955228ae2a9e6f9a11d15be3ca6cf5ee877a03f1fcdbe41f3d6a63510ef",
-      "execution": "CPU demo executed in local Jupyter"
+      "syntax": "passed"
     },
     {
       "file": "notebooks/10_ace_step_music.ipynb",
@@ -79,55 +82,156 @@
     },
     {
       "file": "notebooks/11_depth_maps.ipynb",
+      "sha256": "1377072f28b968f40f1542cdadcc70e5e0fbea47a5a42c9ce65615aa6ec88708",
       "schema": "passed",
       "syntax": "passed",
-      "sha256": "86ce4d97400ae7949ce12b9ff3ce2543cb4c11fe2bf5dfa3cf3bac2a048d5052",
-      "execution": "Model execution not performed"
+      "execution": "CPU demo executed in local Jupyter",
+      "wall_seconds": 2.893
+    },
+    {
+      "file": "notebooks/12_shot_and_keyframe_pack.ipynb",
+      "sha256": "85b9617b5c935fda558abfc77eb11320f805f5f312bb16f19b4dbf0768f71763",
+      "schema": "passed",
+      "syntax": "passed",
+      "execution": "CPU demo executed in local Jupyter",
+      "wall_seconds": 1.459
+    },
+    {
+      "file": "notebooks/13_video_loops.ipynb",
+      "sha256": "ca78396432c25264855b5c788633c832d94409abe52763abd1e46d10e4aad072",
+      "schema": "passed",
+      "syntax": "passed",
+      "execution": "CPU demo executed in local Jupyter",
+      "wall_seconds": 2.833
+    },
+    {
+      "file": "notebooks/14_audio_cleanup.ipynb",
+      "sha256": "791d28899f1b5cc545e70aa222c6c1dd59054026bbf657efd9e4ba828094dc6d",
+      "schema": "passed",
+      "syntax": "passed",
+      "execution": "CPU demo executed in local Jupyter",
+      "wall_seconds": 2.281
+    },
+    {
+      "file": "notebooks/15_image_upscale_cpu.ipynb",
+      "sha256": "6ef707415da017622c6b22b0fad5676b00581f07073dc43a4852d7bfa29271a7",
+      "schema": "passed",
+      "syntax": "passed",
+      "execution": "CPU demo executed in local Jupyter",
+      "wall_seconds": 7.84
+    },
+    {
+      "file": "notebooks/16_social_image_pack.ipynb",
+      "sha256": "07a5893146ac6e11f288ae249fd1244c6e91ad82d3a9a858cdb90c382947e764",
+      "schema": "passed",
+      "syntax": "passed",
+      "execution": "CPU demo executed in local Jupyter",
+      "wall_seconds": 0.931
     }
   ],
   "graphs": {
-    "count": 20,
-    "json_connections": "passed including origin/target port references through embedded subgraphs",
+    "count": 28,
+    "json_connections": "passed, including origin/target port consistency through embedded subgraphs",
     "runtime_import": "not performed",
     "gpu_inference": "not performed",
     "node_source_identifiers": {
-      "checked": 84,
-      "found": 84,
+      "checked": 99,
+      "found": 99,
       "comfyui_revision": "84cae57637451eb1f5001605fb502ea823167b80"
     },
-    "connections_checked": 512
+    "connections_checked": 868
   },
   "model_download_links": {
-    "checked": 41,
-    "http_head_200": 41,
-    "weights_downloaded": false
+    "checked": 56,
+    "http_head_200": 56,
+    "weights_downloaded": false,
+    "all_manifest_urls_revision_pinned": true,
+    "hashes_supplied": 56
   },
   "examples": {
     "delivery-poster.jpg": "1201be78c27c062636838f1abb0be1e227f02a1f49aed274073946281cf569f3",
+    "audio-cleanup-demo.png": "e0d84f42b5eb80e5959894384bf548b18af59c6c529742d2d3d0e131af490488",
+    "depth-demo.png": "060e391b4ebe91de1b7b44863a97d576ee2de1416ada6be547e911adc55a2e0f",
+    "loop-boundary.png": "8be4f020e6e9275336ea85cb27cb233cc4b91ed621c22128352de930b689e403",
+    "narration-demo.wav": "b4471107b09b0d052b4dc0392986c665353c6203778987931736b6f72b6a09d8",
+    "apple-upscale-demo.png": "d05cb07a45197e4d934580ca9c090ca406905b1b25183dec9a6dfdd0a5c4203d",
+    "fuji-apple-small.png": "f1f97dee719594ddf30a3702f0597852e17a41a02d81d31e2a74933a19548a79",
+    "product-source.png": "9ab6ed45d06ed08659c91b258397bebb1caefeaccf0653097b8f8b4f5ea3b8a1",
+    "loop-demo.mp4": "4f8f36be02f52e5857da33fc3d7784f0aee94f85a32d3f96887ed25414ed36bb",
+    "narration-demo.txt": "44f90c83627e81efd81eef9cc4394ebb560f4dc138fef861bd412fb67228eda9",
+    "loop-demo.gif": "829311241a228f5d7f80bec3ed83b28e7bee3bd1a0e6f3c7764d1eee0c101014",
+    "narration-transcript.txt": "ec1937cb51adcacfc4fbdf2b7eed4968b5d5b27b67af99754245d2a91e1e07e8",
+    "apple-removal-demo.png": "29fde5ed9d6968a8b21216eb88751fe38fb174e4548f76e17c8a9c7dcc645f75",
+    "shots-demo.png": "ea3ea6020f484471e97e04c621e80a0f0bf57f12c182ffbfe7d15b89d9c84148",
     "storyboard-demo.png": "96f7a9a0925a9c0c917c596d315123a0911985500deee01bfe913972228de291",
     "delivery-preview.gif": "eb0c6b09fbd49a3bc998331625f0639aee6fcf2031ef8bad9d184cfb925da2b9",
-    "delivery-demo.mp4": "aa7b63cc5a6628db9e0bbc4cde2567e1cc08db5d86be5c9807490ebdbac652f0",
+    "narration-transcript.srt": "fd5c529fc7a91cccb079967bcdb7689e71c764602d5f1d86a05fea1531416113",
+    "social-demo.png": "3c3c7fa9d3c0f76f332ae0ed8cffa099e6ca1a7f34eb86ffc56703d2fd5aa296",
     "montage-demo.mp4": "a84e7ae47f66042488a75a23010d7dc74a01eeaa8d6b7fd8e1408e04260b1fcd",
+    "upscale-demo.png": "1f02161b300ebb92940c6b603f18a71042c270d04a341a5fb711bd66a50b976e",
     "montage-poster.jpg": "a3a6a390e2dcb88ea3f76d8ccf9a61a87913974594a81aa2eda10715be8ecc96",
+    "fuji-apple-source.jpg": "cebb78cd5e0d677d6cfb2aa904c7cc5ba4732ccb6936a645f5f22ecbe7ac53f9",
+    "audio-after.wav": "904c7c22ab72cfaf61161085041fc6748c92be77582b839d0ad01013a6b7a0b7",
+    "low-res-source.png": "fa793adbf006134940c486ba11b71be82ccc040ed1e7c55d5141b86afd55f1ef",
+    "audio-before.wav": "4d25fd71259fce450a06681bbcb654cfc8f1968abae9075d1c494acd480c29b4",
+    "depth-scene.png": "40638578588e6d087ee8ce7ccfdd61bf763b57457613956e0afa4500ba52b4eb",
     "background-removal-demo.png": "c5c2520d92ce4aecae5be3c780850dc690152a7441357af075ad026cb25f935f",
     "masks-demo.png": "4015c1e0a84e2cf3c63d318231a1fcecda87689d72c634493119cb0a2629cd0d",
-    "color-match-demo.png": "59d8d01aae39eab4738651b99d98f5fc65e29a9a8c2e011d392c30b0e8bf5e96"
+    "color-match-demo.png": "59d8d01aae39eab4738651b99d98f5fc65e29a9a8c2e011d392c30b0e8bf5e96",
+    "delivery-demo.mp4": "aa7b63cc5a6628db9e0bbc4cde2567e1cc08db5d86be5c9807490ebdbac652f0",
+    "fuji-apple-low-res.png": "cb3eae8f48fb6f498642eb19f118487578e5f33896b4053d0df9d4293df467e8"
   },
   "limits": [
-    "Colab hosted upload/download controls untested",
-    "No fresh GPU or Whisper model execution",
-    "No GPU output quality, memory fit or timing measurements",
-    "Graph source checks do not prove runtime import or inference",
-    "ACE-Step, Depth Anything, Marigold, relighting and interpolation model inference not performed; no fresh ComfyUI runtime import"
+    "Hosted Colab upload/download controls and complete fresh-machine installs untested",
+    "Qwen/Wan/ACE-Step notebooks and all ComfyUI runtime/GPU inference unexecuted",
+    "CPU examples are bounded demos, not broad quality, timing, or memory-fit benchmarks",
+    "Metadata/connection/hash checks do not establish GPU runtime or output quality"
   ],
   "expansion_date_utc": "2026-12-03",
-  "cpu_model_inference": {
-    "model": "U2-NetP ONNX",
-    "input": "original synthetic product drawing",
-    "provider": "CPUExecutionProvider",
-    "runtime": "onnxruntime 1.24.4",
-    "model_downloaded_in_validation": true,
-    "weights_redistributed": false,
-    "model_sha256": "309c8469258dda742793dce0ebea8e6dd393174f89934733ecc8b14c76f4ddd8"
-  }
+  "cpu_model_inference": [
+    {
+      "model": "U2-NetP",
+      "input": "original drawing and public-domain USDA object photo",
+      "runtime": "ONNX Runtime 1.24.4 CPU",
+      "weights_redistributed": false
+    },
+    {
+      "model": "Whisper tiny.en",
+      "input": "original eSpeak narration",
+      "runtime": "faster-whisper 1.2.1 / CTranslate2 4.9.1 INT8 / PyAV 16.0.1 CPU",
+      "weights_redistributed": false
+    },
+    {
+      "model": "Depth Anything V2 Small FP32 ONNX",
+      "input": "original drawn perspective scene",
+      "runtime": "ONNX Runtime 1.24.4 CPU",
+      "weights_redistributed": false
+    },
+    {
+      "model": "Real-ESRGAN x4plus FP32 ONNX",
+      "input": "downsampled original drawing and public-domain USDA object photo",
+      "runtime": "ONNX Runtime 1.24.4 CPU",
+      "weights_redistributed": false
+    }
+  ],
+  "elite_expansion_date_pacific": "2026-12-02",
+  "additional_photo_executions": [
+    {
+      "file": "notebooks/09_background_removal_cpu.ipynb",
+      "sha256": "b788e5642b7364a922bcf3ddef528057163cfa8158839b42a9a4ca701575bf26",
+      "input_asset": "fuji-apple-small.png",
+      "input_sha256": "f1f97dee719594ddf30a3702f0597852e17a41a02d81d31e2a74933a19548a79",
+      "input_rights": "Public domain, Scott Bauer / USDA ARS, K7602-2",
+      "execution": "Actual notebook cells executed on documented local input"
+    },
+    {
+      "file": "notebooks/15_image_upscale_cpu.ipynb",
+      "sha256": "6ef707415da017622c6b22b0fad5676b00581f07073dc43a4852d7bfa29271a7",
+      "input_asset": "fuji-apple-low-res.png",
+      "input_sha256": "cb3eae8f48fb6f498642eb19f118487578e5f33896b4053d0df9d4293df467e8",
+      "input_rights": "Public domain, Scott Bauer / USDA ARS, K7602-2",
+      "execution": "Actual notebook cells executed on documented local input"
+    }
+  ],
+  "cpu_notebook_demos_executed": 13
 }

@@ -1,81 +1,88 @@
 # Creator Workflows by Magic Hour
 
-**Colab notebooks and ComfyUI workflows for making images, videos, music, references, and captions.**
+**Make the asset. Keep the files. Finish the project.**
 
-Start with a creative task. Get the files, follow the recipe, and keep working with the tools you already use. No Magic Hour account or API key is needed. Model downloads and GPU compute have their own requirements.
+Colab notebooks and ComfyUI graphs for images, video, audio, and the work between generations: references, masks, captions, color, crops, loops, and delivery.
 
-This collection contains **11 notebooks and 20 ComfyUI graphs**. Nineteen graphs are selected from Comfy Org's MIT-licensed templates, with credits and a pinned source revision; one is a small original product-compositing pipeline. The notebooks are small, original workflow wrappers. This is an early collection: CPU demos have execution receipts; GPU generation recipes are previews, with no fresh inference claim. [Exact validation scope](docs/validation.md).
+**16 notebooks · 28 ComfyUI graphs · 4 starter kits · 13 locally executed CPU notebook demos**
 
-## Pick something to make
+No Magic Hour account or API key. Model downloads and compute are separate. Original notebook wrappers and guides are MIT; 27 graphs are credited Comfy Org examples and one has original product-compositing wiring. [Credits](NOTICE.md) · [What actually ran](docs/validation.md).
 
-| I want to… | Start here | What I get |
+**[Start here](START_HERE.md)** · **[Starter kits](#build-a-complete-project)** · **[Output gallery](examples/README.md)** · **[Full catalog](docs/catalog.json)**
+
+## Try something that runs on CPU
+
+| Make this | Open in Colab | Files you keep |
 | --- | --- | --- |
-| Make or split a storyboard/reference grid | [Open notebook](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/01_storyboard_and_reference_sheets.ipynb) · [Browser tool](https://magichourhq.github.io/media-grid/) | Labeled sheet, separate panels, ZIP. CPU demo included. |
-| Finish a short clip for sharing | [Open notebook](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/02_video_delivery_pack.ipynb) | MP4, poster, GIF, optional burned-in SRT, ZIP. CPU demo included. |
-| Edit an image with instructions | [Qwen Colab](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/03_qwen_image_edit.ipynb) · [ComfyUI graph](workflows/comfyui/image_qwen_image_edit_2511.json) | Edited image and saved prompt/seed. GPU preview. |
-| Generate a short shot from text | [Wan Colab](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/04_wan_text_to_video.ipynb) | Silent MP4 and generation settings. GPU preview. |
-| Turn speech into editable subtitles | [Whisper Colab](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/05_whisper_subtitles.ipynb) | SRT, VTT, TXT, TSV, JSON. Model-run preview. |
-| Generate an image locally | [FLUX.1 Schnell](workflows/comfyui/flux_schnell_full_text_to_image.json) · [Qwen Image](workflows/comfyui/image_qwen_image.json) | An image generated in ComfyUI. |
-| Break an image into layers | [Qwen Image Layered](workflows/comfyui/image_qwen_image_layered.json) | Generated layer images to inspect and assemble. |
-| Animate an image | [Wan 2.2 5B](workflows/comfyui/video_wan2_2_5B_ti2v.json) | A short video from an input frame and prompt. |
-| Connect a first and last frame | [Wan 2.2 transition](workflows/comfyui/video_wan2_2_14B_flf2v.json) | A video transition between two supplied frames. |
-| Restyle video while keeping its structure | [Wan VACE video-to-video](workflows/comfyui/video_wan_vace_14B_v2v.json) | Video conditioned on source edges and references. |
-| Expand the frame around a video | [Wan VACE outpaint](workflows/comfyui/video_wan_vace_outpainting.json) | Generated content outside the original frame. |
-| Remove an image background | [BiRefNet](workflows/comfyui/utility_birefnet_remove_background.json) | A mask and an image with alpha. |
-| Upscale a video | [Real-ESRGAN](workflows/comfyui/utility-gan_upscaler.json) | A larger video. Inspect faces, texture, and audio afterward. |
-| Make background-removal assets on CPU | [U²-NetP Colab](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/09_background_removal_cpu.ipynb) | Actual model-run demo; mask, alpha PNG, white composite. |
-| Prepare a mask or composite a product | [Mask Colab](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/06_masks_and_composites.ipynb) · [Product composite graph](workflows/comfyui/product_cutout_composite.json) · [Mask operations](workflows/comfyui/basic_mask_operations_and_compositing.json) | Region masks, soft edges, transparent assets, new-background composite. |
-| Match a color look and export a LUT | [Color Colab](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/08_color_match_and_lut.ipynb) | Before/reference/after PNGs and a `.cube` LUT. CPU demo executed. |
-| Cut a still-image montage to audio onsets | [Montage Colab](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/07_audio_reactive_montage.ipynb) | MP4, editable cut times, poster. CPU demo executed. |
-| Sketch music or a song | [ACE-Step Colab](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/10_ace_step_music.ipynb) · [Instrumental graph](workflows/comfyui/audio_ace_step_1_t2a_instrumentals.json) · [Lyrics graph](workflows/comfyui/audio_ace_step_1_t2a_song.json) | Audio and recipe. GPU preview. |
-| Restyle my own music | [ACE-Step music editing](workflows/comfyui/audio_ace_step_1_m2m_editing.json) | Audio-conditioned music variation. GPU preview. |
-| Estimate depth or surface orientation | [Depth Small Colab](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/11_depth_maps.ipynb) · [Marigold depth](workflows/comfyui/image_marigold_v2_depth_estimation.json) · [Marigold normals](workflows/comfyui/image_marigold_v2_surface_normal_estimation.json) | Relative maps for inspection and compatible control models. Model-run previews. |
-| Change the lighting of an image | [Qwen relight](workflows/comfyui/image_qwen_image_edit_2509_relight.json) | Generated lighting variation. GPU preview. |
-| Add intermediate video frames | [FILM interpolation](workflows/comfyui/utility_video_frame_interpolation.json) | Smoother or retimed motion. Model-run preview. |
-| Generate video guided by a reference | [Wan VACE reference-to-video](workflows/comfyui/video_wan_vace_14B_ref2v.json) | Reference-conditioned video, separate 1.3B/14B branches. GPU preview. |
+| Clean subject cutout | [09 Background removal](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/09_background_removal_cpu.ipynb) | Mask, transparent PNG, white composite |
+| Editable captions | [05 Whisper](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/05_whisper_subtitles.ipynb) | SRT, VTT, TXT, TSV, word/segment JSON |
+| Larger image with a baseline comparison | [15 Real-ESRGAN](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/15_image_upscale_cpu.ipynb) | 4× PNG, Lanczos baseline, model recipe |
+| Relative depth map | [11 Depth Anything Small](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/11_depth_maps.ipynb) | Raw predictions, 16-bit map, colored preview |
+| Shot references from a clip | [12 Shot pack](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/12_shot_and_keyframe_pack.ipynb) | Keyframes, shot times, contact sheet |
+| Short video loop | [13 Loop maker](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/13_video_loops.ipynb) | Silent crossfaded MP4, GIF, boundary preview |
+| Cleaner, measured dialogue audio | [14 Audio cleanup](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/14_audio_cleanup.ipynb) | Before/after WAV, loudness measurements |
+| Vertical, square, and wide images | [16 Social reframing](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/16_social_image_pack.ipynb) | Clean crops, separate guides, contact sheet |
+| Storyboard / reference grid | [01 Storyboard](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/01_storyboard_and_reference_sheets.ipynb) | Labeled sheet, clean panels, ZIP |
+| Hard/soft edit masks | [06 Masks](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/06_masks_and_composites.ipynb) | Region masks, cutout, composite |
+| A reusable color look | [08 Color match](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/08_color_match_and_lut.ipynb) | Comparison PNGs, `.cube` LUT |
+| Audio-reactive still montage | [07 Montage](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/07_audio_reactive_montage.ipynb) | MP4, cut times, poster |
+| Sharing / delivery package | [02 Delivery](https://colab.research.google.com/github/magichourhq/creator-workflows/blob/main/notebooks/02_video_delivery_pack.ipynb) | Captioned MP4, poster, GIF, ZIP |
 
-The ComfyUI graphs are structurally checked previews. Model graphs require separately downloaded weights; masks/compositing need no model. All need a recent ComfyUI installation. GPU memory, output quality, and generation time have not been measured for these copies. [Recipes and limitations](docs/recipes.md) · [Model downloads](docs/model-manifest.json) · [More community workflows](docs/community-workflows.md).
+Run the built-in demo first, then use your own input. The model paths above include actual CPU inference receipts for transcription, segmentation, depth, and upscaling. Hosted Colab buttons and fresh-machine installs are separate checks. [Hardware and downloads](docs/hardware.md).
 
-**Want a complete result?** Follow one of [six project walkthroughs](docs/projects.md): product clip, storyboard transition, music montage, reusable color look, depth study, or captioned dialogue. [Choose hardware](docs/hardware.md) · [Searchable artifact catalog](docs/catalog.json).
+## See the output
 
-## First run
+Actual U²-NetP inference: source photograph → predicted mask → white-background composite.
 
-**Colab:** open a notebook above. Notebooks 01, 02, and 06–09 run built-in CPU demos. Notebook 09 includes a real compact model inference. GPU notebooks explain their memory and disk requirements before downloading models. Read those first. Colab resources are limited and availability varies; a free runtime is not guaranteed to fit these models. The notebooks stay in the notebook interface and do not open public tunnels.
+![Actual background-removal output on a public-domain object photo](examples/apple-removal-demo.png)
 
-**ComfyUI:** download this repository's ZIP from **Code > Download ZIP**, or clone it. Open a graph from `workflows/comfyui/` in ComfyUI. Follow the notes in the graph, install its model files in the named folders, replace every example input with your own, and queue one short output. Some graphs use built-in subgraphs and need a current frontend. [Full setup](docs/comfyui.md).
+Photo: Scott Bauer / USDA ARS, K7602-2, public domain. [Source and modifications](examples/CREDITS.md). This demonstrates one object photo, not a broad segmentation benchmark.
 
-**Whose work is this?** Magic Hour authors the notebooks, guides, and product-compositing wiring. Comfy Org and the upstream model/node authors made the underlying tools and imported example graphs. [Credits, versions, and changes](NOTICE.md) · [Source manifest](docs/source-manifest.json).
+A downsampled copy enlarged with Lanczos and Real-ESRGAN:
 
-## A small finished workflow
+![Lanczos baseline and actual CPU Real-ESRGAN output](examples/apple-upscale-demo.png)
 
-Make a reference sheet → edit one image → animate it → transcribe the dialogue → export the clip, poster, and GIF. Keep prompts and seeds with each result. Change one thing at a time and compare the full output before continuing.
+Upscaling can invent texture and change small details. Compare with the source and keep the baseline. [More outputs, audio, loops, and transcripts](examples/README.md).
 
-The included storyboard demo is generated by the CPU notebook using simple drawn shapes:
+## Build a complete project
 
-![Contact sheet produced by the included CPU notebook](examples/storyboard-demo.png)
+| Starter kit | Follow the files from input to output |
+| --- | --- |
+| [Product studio](kits/product-studio/README.md) | Photo → cutout → background composite → social crops; optional relighting |
+| [Captioned dialogue](kits/captioned-dialogue/README.md) | Narration → corrected captions → measured audio cleanup → delivery pack |
+| [Shot lab](kits/shot-lab/README.md) | Video → shot references → storyboard → loop or generated transition |
+| [Music visualizer](kits/music-visualizer/README.md) | Your audio + stills → montage; optional original music sketch |
 
-It is a layout demo, not a sample of Qwen or Wan image quality. [Watch the CPU export demo](examples/delivery-demo.mp4).
+Each kit names its inputs, exports, handoff files, and checks. [Six additional project walkthroughs](docs/projects.md).
 
-## More CPU examples
+## Generate or edit with ComfyUI
 
-Actual U²-NetP inference on an original synthetic product drawing: input → predicted mask → white-background composite. This is a reproducibility demo, not a photo-quality benchmark.
+**Graph previews:** source, model references, and connections checked. No fresh ComfyUI runtime import or GPU inference is claimed. Start with one active branch and a short input. [Import/setup](docs/comfyui.md) · [Model sizes and exact downloads](docs/model-downloads.md) · [Recipes](docs/recipes.md).
 
-![Actual compact-model background-removal demo](examples/background-removal-demo.png)
+| Task | Graphs |
+| --- | --- |
+| Generate images | [FLUX.1 Schnell](workflows/comfyui/flux_schnell_full_text_to_image.json) · [FLUX.2 Klein 4B](workflows/comfyui/image_flux2_klein_text_to_image.json) · [Qwen Image](workflows/comfyui/image_qwen_image.json) |
+| Edit with references | [Qwen Edit](workflows/comfyui/image_qwen_image_edit_2511.json) · [FLUX.2 Klein edit](workflows/comfyui/image_flux2_klein_image_edit_4b_distilled.json) |
+| Edit a region or keep a control map | [Qwen InstantX inpaint](workflows/comfyui/image_qwen_image_instantx_inpainting_controlnet.json) · [Qwen Union control](workflows/comfyui/image_qwen_image_union_control_lora.json) |
+| Change angle, light, or layers | [Multi-angle](workflows/comfyui/template_qwen_multiangle.app.json) · [Relight](workflows/comfyui/image_qwen_image_edit_2509_relight.json) · [Layers](workflows/comfyui/image_qwen_image_layered.json) |
+| Animate an image or connect endpoints | [Wan 2.2 5B](workflows/comfyui/video_wan2_2_5B_ti2v.json) · [Wan first/last](workflows/comfyui/video_wan2_2_14B_flf2v.json) · [Wan Fun start/end](workflows/comfyui/video_wan2_2_5B_fun_inpaint.json) |
+| Control / restyle / expand video | [Wan Fun control](workflows/comfyui/video_wan2_2_5B_fun_control.json) · [VACE video-to-video](workflows/comfyui/video_wan_vace_14B_v2v.json) · [VACE reference](workflows/comfyui/video_wan_vace_14B_ref2v.json) · [VACE outpaint](workflows/comfyui/video_wan_vace_outpainting.json) |
+| Make music or a variation | [ACE-Step 1.5](workflows/comfyui/audio_ace_step_1_5_split.json) · [v1 instrumental](workflows/comfyui/audio_ace_step_1_t2a_instrumentals.json) · [v1 song](workflows/comfyui/audio_ace_step_1_t2a_song.json) · [v1 audio variation](workflows/comfyui/audio_ace_step_1_m2m_editing.json) |
+| Prepare / finish assets | [BiRefNet](workflows/comfyui/utility_birefnet_remove_background.json) · [Real-ESRGAN video](workflows/comfyui/utility-gan_upscaler.json) · [FILM interpolation](workflows/comfyui/utility_video_frame_interpolation.json) · [Mask operations](workflows/comfyui/basic_mask_operations_and_compositing.json) · [Product composite](workflows/comfyui/product_cutout_composite.json) |
+| Estimate geometry cues | [Marigold depth](workflows/comfyui/image_marigold_v2_depth_estimation.json) · [Marigold normals](workflows/comfyui/image_marigold_v2_surface_normal_estimation.json) |
 
-Source → reference → statistical color match, with a reusable LUT:
+Prefer direct notebook inference? [Qwen edit](notebooks/03_qwen_image_edit.ipynb), [Wan text-to-video](notebooks/04_wan_text_to_video.ipynb), and [ACE-Step v1 music](notebooks/10_ace_step_music.ipynb) are GPU previews with preflight checks. They are separate implementations from the graphs, not output-parity claims.
 
-![Color-match CPU notebook output](examples/color-match-demo.png)
+## Versions, licenses, and contributions
 
-[Watch the audio-reactive montage demo](examples/montage-demo.mp4), made with original stills and synthesized clicks.
+Graph model download references are pinned to specific repository revisions, with file sizes and SHA-256 hashes. This fixes the weight references, not the full Python/CUDA environment. Models retain their own terms. No weights are redistributed. Optional VACE CausVid adapters remain bypassed because their exact weight licensing was not established.
 
-## More tools from Magic Hour
+Original notebooks/guides: [MIT](LICENSE). Imported graphs and adapted node UI records: [Comfy Org MIT notice](licenses/Comfy-Org-MIT.txt). [Source manifest](docs/source-manifest.json) · [Model manifest](docs/model-manifest.json) · [Execution receipts](docs/validation-receipt.json) · [Media credits](examples/CREDITS.md).
 
-For local editing and finishing, see [Magic Cut](https://github.com/magichourhq/magic-cut), [Magic Transcript Editor](https://github.com/magichourhq/magic-transcript-editor), [Magic Effects](https://github.com/magichourhq/magic-effects), [Magic Encoder](https://github.com/magichourhq/magic-encoder), and [Magic Upscale](https://github.com/magichourhq/magic-upscale). Each project has its own platform support and release status.
+[Contributions welcome](CONTRIBUTING.md). Bring a useful task, public provenance, and an honest account of what ran. [More external notebooks](docs/community-workflows.md).
 
-If you prefer creating in a browser, [Magic Hour](https://magichour.ai/?utm_source=github&utm_medium=opensource&utm_campaign=creator_workflows) offers image, video, and audio tools. It is a separate hosted product with its own pricing and terms. These notebooks and graphs run independently of it.
+## More from Magic Hour
 
-## License and contributions
+For editing and finishing: [Magic Cut](https://github.com/magichourhq/magic-cut), [Transcript Editor](https://github.com/magichourhq/magic-transcript-editor), [Effects](https://github.com/magichourhq/magic-effects), [Encoder](https://github.com/magichourhq/magic-encoder), [Upscale](https://github.com/magichourhq/magic-upscale), and [Media Grid](https://magichourhq.github.io/media-grid/). Each has its own platform/release status.
 
-Original notebooks and documentation: [MIT](LICENSE). Imported graph copyright and permission notice: [Comfy Org MIT](licenses/Comfy-Org-MIT.txt). ComfyUI, Python packages, model weights, and media retain their own licenses. No model weights are redistributed here. Optional VACE CausVid LoRAs are bypassed because their exact weight licensing was not established in this review.
-
-Have a workflow that makes something useful? [Contributions welcome](CONTRIBUTING.md). Include public provenance and an honest description of what actually ran.
+Prefer a browser workflow? [Magic Hour](https://magichour.ai/?utm_source=github&utm_medium=opensource&utm_campaign=creator_workflows) is our separate hosted image/video/audio product with its own pricing and terms. This collection runs independently of it.

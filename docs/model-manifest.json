@@ -1,10 +1,10 @@
 {
   "checked_date": "2026-12-02",
-  "scope": "Model metadata and download locations only. No weights are distributed. Repository license labels are not an audit of every encoder, VAE or optional LoRA. Follow each model card.",
+  "scope": "Graph download URLs are pinned to recorded repository revisions. Per-file LFS hashes/sizes are recorded where supplied. No weights are redistributed. Repository license labels do not audit every downstream use.",
   "models": [
     {
       "name": "wan2.1_vace_1.3B_fp16.safetensors",
-      "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/diffusion_models/wan2.1_vace_1.3B_fp16.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/d6258323e18f14c60d37899da97ca555f3118259/split_files/diffusion_models/wan2.1_vace_1.3B_fp16.safetensors",
       "directory": "diffusion_models",
       "repository": "Comfy-Org/Wan_2.1_ComfyUI_repackaged",
       "used_by": [
@@ -17,11 +17,13 @@
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 4309519800,
+      "sha256": "640ccc0577e6a5d4bb15cd91b11b699ef914fc55f126c5a1c544e152130784f2"
     },
     {
       "name": "Wan21_CausVid_bidirect2_T2V_1_3B_lora_rank32.safetensors",
-      "url": "https://huggingface.co/Kijai/WanVideo_comfy/resolve/main/Wan21_CausVid_bidirect2_T2V_1_3B_lora_rank32.safetensors",
+      "url": "https://huggingface.co/Kijai/WanVideo_comfy/resolve/8260d429d19fd7a72304cad059160b95d843913f/Wan21_CausVid_bidirect2_T2V_1_3B_lora_rank32.safetensors",
       "directory": "loras",
       "repository": "Kijai/WanVideo_comfy",
       "used_by": [
@@ -34,11 +36,13 @@
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/Kijai/WanVideo_comfy",
-      "optional_bypassed": true
+      "optional_bypassed": true,
+      "bytes": 91233416,
+      "sha256": "8e5331e780ffb16520bf1ff7ba90188ebd271a4698e5be8e618800e809cca704"
     },
     {
       "name": "umt5_xxl_fp16.safetensors",
-      "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/text_encoders/umt5_xxl_fp16.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/d6258323e18f14c60d37899da97ca555f3118259/split_files/text_encoders/umt5_xxl_fp16.safetensors",
       "directory": "text_encoders",
       "repository": "Comfy-Org/Wan_2.1_ComfyUI_repackaged",
       "used_by": [
@@ -51,11 +55,13 @@
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 11366399385,
+      "sha256": "7b8850f1961e1cf8a77cca4c964a358d303f490833c6c087d0cff4b2f99db2af"
     },
     {
       "name": "wan_2.1_vae.safetensors",
-      "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/vae/wan_2.1_vae.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/d6258323e18f14c60d37899da97ca555f3118259/split_files/vae/wan_2.1_vae.safetensors",
       "directory": "vae",
       "repository": "Comfy-Org/Wan_2.1_ComfyUI_repackaged",
       "used_by": [
@@ -68,11 +74,13 @@
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 253815318,
+      "sha256": "2fc39d31359a4b0a64f55876d8ff7fa8d780956ae2cb13463b0223e15148976b"
     },
     {
       "name": "wan2.1_vace_14B_fp16.safetensors",
-      "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/diffusion_models/wan2.1_vace_14B_fp16.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/d6258323e18f14c60d37899da97ca555f3118259/split_files/diffusion_models/wan2.1_vace_14B_fp16.safetensors",
       "directory": "diffusion_models",
       "repository": "Comfy-Org/Wan_2.1_ComfyUI_repackaged",
       "used_by": [
@@ -85,30 +93,36 @@
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 34675323640,
+      "sha256": "f202a5c59b8a91ada1862c46a038214f1f7f216c61ec8350d25f69b919da4307"
     },
     {
       "name": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
-      "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors?download=true",
+      "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/d6258323e18f14c60d37899da97ca555f3118259/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors",
       "directory": "text_encoders",
       "repository": "Comfy-Org/Wan_2.1_ComfyUI_repackaged",
       "used_by": [
-        "video_wan_vace_outpainting.json",
-        "video_wan_vace_14B_v2v.json",
         "video_wan2_2_14B_flf2v.json",
+        "video_wan2_2_5B_fun_control.json",
+        "video_wan2_2_5B_fun_inpaint.json",
+        "video_wan2_2_5B_ti2v.json",
         "video_wan_vace_14B_ref2v.json",
-        "video_wan2_2_5B_ti2v.json"
+        "video_wan_vace_14B_v2v.json",
+        "video_wan_vace_outpainting.json"
       ],
       "revision": "d6258323e18f14c60d37899da97ca555f3118259",
       "license": "apache-2.0",
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 6735906897,
+      "sha256": "c3355d30191f1f066b26d93fba017ae9809dce6c627dda5f6a66eaa651204f68"
     },
     {
       "name": "Wan21_CausVid_14B_T2V_lora_rank32.safetensors",
-      "url": "https://huggingface.co/Kijai/WanVideo_comfy/resolve/main/Wan21_CausVid_14B_T2V_lora_rank32.safetensors",
+      "url": "https://huggingface.co/Kijai/WanVideo_comfy/resolve/8260d429d19fd7a72304cad059160b95d843913f/Wan21_CausVid_14B_T2V_lora_rank32.safetensors",
       "directory": "loras",
       "repository": "Kijai/WanVideo_comfy",
       "used_by": [
@@ -121,7 +135,9 @@
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/Kijai/WanVideo_comfy",
-      "optional_bypassed": true
+      "optional_bypassed": true,
+      "bytes": 319116504,
+      "sha256": "e5664f709f39b8352e8487e412efdac5c2fc283f21d06e289a19344daaaa198d"
     },
     {
       "name": "qwen_2.5_vl_7b_fp8_scaled.safetensors",
@@ -129,19 +145,26 @@
       "directory": "text_encoders",
       "repository": "Comfy-Org/Qwen-Image_ComfyUI",
       "used_by": [
+        "image_qwen_image.json",
+        "image_qwen_image_edit_2509_relight.json",
+        "image_qwen_image_edit_2511.json",
+        "image_qwen_image_instantx_inpainting_controlnet.json",
         "image_qwen_image_layered.json",
-        "image_qwen_image_edit_2511.json"
+        "image_qwen_image_union_control_lora.json",
+        "template_qwen_multiangle.app.json"
       ],
       "revision": "1f12b17be14c89b026c51a91d67c32f84bb047bc",
       "license": "apache-2.0",
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 9384670680,
+      "sha256": "cb5636d852a0ea6a9075ab1bef496c0db7aef13c02350571e388aea959c5c0b4"
     },
     {
       "name": "qwen_image_layered_vae.safetensors",
-      "url": "https://huggingface.co/Comfy-Org/Qwen-Image-Layered_ComfyUI/resolve/main/split_files/vae/qwen_image_layered_vae.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/Qwen-Image-Layered_ComfyUI/resolve/02130716aaf54a36f84c9fcfa8a373ab06284e2b/split_files/vae/qwen_image_layered_vae.safetensors",
       "directory": "vae",
       "repository": "Comfy-Org/Qwen-Image-Layered_ComfyUI",
       "used_by": [
@@ -152,11 +175,13 @@
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/Comfy-Org/Qwen-Image-Layered_ComfyUI",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 253816616,
+      "sha256": "c5320595fc61859ccdd0282184208f7b781c983b8ce4c6bc3e7723a807d3d28d"
     },
     {
       "name": "qwen_image_layered_bf16.safetensors",
-      "url": "https://huggingface.co/Comfy-Org/Qwen-Image-Layered_ComfyUI/resolve/main/split_files/diffusion_models/qwen_image_layered_bf16.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/Qwen-Image-Layered_ComfyUI/resolve/02130716aaf54a36f84c9fcfa8a373ab06284e2b/split_files/diffusion_models/qwen_image_layered_bf16.safetensors",
       "directory": "diffusion_models",
       "repository": "Comfy-Org/Qwen-Image-Layered_ComfyUI",
       "used_by": [
@@ -167,11 +192,13 @@
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/Comfy-Org/Qwen-Image-Layered_ComfyUI",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 40861043888,
+      "sha256": "736a424a7abe52613b1fb4445cad3cd4603dc00055ad5ec790e3b8b1550290fd"
     },
     {
       "name": "ace_step_v1_3.5b.safetensors",
-      "url": "https://huggingface.co/Comfy-Org/ACE-Step_ComfyUI_repackaged/resolve/main/all_in_one/ace_step_v1_3.5b.safetensors?download=true",
+      "url": "https://huggingface.co/Comfy-Org/ACE-Step_ComfyUI_repackaged/resolve/ea4f3d349e84d5c098cc8e8b904a30fde59fc99a/all_in_one/ace_step_v1_3.5b.safetensors",
       "directory": "checkpoints",
       "repository": "Comfy-Org/ACE-Step_ComfyUI_repackaged",
       "used_by": [
@@ -184,11 +211,13 @@
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/Comfy-Org/ACE-Step_ComfyUI_repackaged",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 7699743341,
+      "sha256": "f07cad74c4adce52ca14ca1bdf74cf3c14cbafb0823b95eca4459467fa369f40"
     },
     {
       "name": "RealESRGAN_x4plus.safetensors",
-      "url": "https://huggingface.co/Comfy-Org/Real-ESRGAN_repackaged/resolve/main/RealESRGAN_x4plus.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/Real-ESRGAN_repackaged/resolve/5fd49b7b278836f48af63ecd314d0f98ab336105/RealESRGAN_x4plus.safetensors",
       "directory": "upscale_models",
       "repository": "Comfy-Org/Real-ESRGAN_repackaged",
       "used_by": [
@@ -199,11 +228,13 @@
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/Comfy-Org/Real-ESRGAN_repackaged",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 66857836,
+      "sha256": "37f9a931c215f040aa6d50f711f2cb115f713c46df1d0d6469a8bd7bfe9a60bb"
     },
     {
       "name": "qwen_image_edit_2509_int8_convrot.safetensors",
-      "url": "https://huggingface.co/Comfy-Org/marigold-v2-0/resolve/main/diffusion_models/qwen_image_edit_2509_int8_convrot.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/marigold-v2-0/resolve/c72066eab6d5d3b8d862a29a67b6d8cdc4d63941/diffusion_models/qwen_image_edit_2509_int8_convrot.safetensors",
       "directory": "diffusion_models",
       "repository": "Comfy-Org/marigold-v2-0",
       "used_by": [
@@ -215,11 +246,13 @@
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/Comfy-Org/marigold-v2-0",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 20499083752,
+      "sha256": "638402843782296122f42f2ff557a63a9535c4fbc3f6978308042c8d0f4012b4"
     },
     {
       "name": "marigold_v2_depth_log_stage2.safetensors",
-      "url": "https://huggingface.co/Comfy-Org/marigold-v2-0/resolve/main/loras/marigold_v2_depth_log_stage2.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/marigold-v2-0/resolve/c72066eab6d5d3b8d862a29a67b6d8cdc4d63941/loras/marigold_v2_depth_log_stage2.safetensors",
       "directory": "loras",
       "repository": "Comfy-Org/marigold-v2-0",
       "used_by": [
@@ -230,11 +263,13 @@
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/Comfy-Org/marigold-v2-0",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 1703764632,
+      "sha256": "ec1f5649eef5ddb487b4de2222f6b62837f094c02d652843bd4fceb481037ca0"
     },
     {
       "name": "marigold_v2_depth_conditioning.safetensors",
-      "url": "https://huggingface.co/Comfy-Org/marigold-v2-0/resolve/main/embeddings/marigold_v2_depth_conditioning.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/marigold-v2-0/resolve/c72066eab6d5d3b8d862a29a67b6d8cdc4d63941/embeddings/marigold_v2_depth_conditioning.safetensors",
       "directory": "embeddings",
       "repository": "Comfy-Org/marigold-v2-0",
       "used_by": [
@@ -245,11 +280,13 @@
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/Comfy-Org/marigold-v2-0",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 2422904,
+      "sha256": "9f5c00a2df993136c541cdbc37bcfb81ab1ba81adaec25bfb9cbfff81edd7c9c"
     },
     {
       "name": "marigold_v2_depth_log_stage2_vae.safetensors",
-      "url": "https://huggingface.co/Comfy-Org/marigold-v2-0/resolve/main/vae/marigold_v2_depth_log_stage2_vae.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/marigold-v2-0/resolve/c72066eab6d5d3b8d862a29a67b6d8cdc4d63941/vae/marigold_v2_depth_log_stage2_vae.safetensors",
       "directory": "vae",
       "repository": "Comfy-Org/marigold-v2-0",
       "used_by": [
@@ -260,11 +297,13 @@
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/Comfy-Org/marigold-v2-0",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 253806278,
+      "sha256": "0c1a95f7410678a93b59ba42b3a069f50b54ff9f6e35525699eb8fcd63ce332c"
     },
     {
       "name": "wan2.2_i2v_high_noise_14B_fp8_scaled.safetensors",
-      "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/diffusion_models/wan2.2_i2v_high_noise_14B_fp8_scaled.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/5df3a4a3ed0628002308022198249dbbbd045d09/split_files/diffusion_models/wan2.2_i2v_high_noise_14B_fp8_scaled.safetensors",
       "directory": "diffusion_models",
       "repository": "Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
       "used_by": [
@@ -275,11 +314,13 @@
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 14294742832,
+      "sha256": "6122e79d55e0f235698d11d657f3b196c5273c830da00b2b013c5a048d5e6a42"
     },
     {
       "name": "wan2.2_i2v_low_noise_14B_fp8_scaled.safetensors",
-      "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/diffusion_models/wan2.2_i2v_low_noise_14B_fp8_scaled.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/5df3a4a3ed0628002308022198249dbbbd045d09/split_files/diffusion_models/wan2.2_i2v_low_noise_14B_fp8_scaled.safetensors",
       "directory": "diffusion_models",
       "repository": "Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
       "used_by": [
@@ -290,11 +331,13 @@
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 14294742832,
+      "sha256": "5471a457b6ac404202a5fbe6c11595a3d5641fc766b00f38763f72303fffc21e"
     },
     {
       "name": "wan_2.1_vae.safetensors",
-      "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/vae/wan_2.1_vae.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/5df3a4a3ed0628002308022198249dbbbd045d09/split_files/vae/wan_2.1_vae.safetensors",
       "directory": "vae",
       "repository": "Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
       "used_by": [
@@ -305,11 +348,13 @@
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 253815318,
+      "sha256": "2fc39d31359a4b0a64f55876d8ff7fa8d780956ae2cb13463b0223e15148976b"
     },
     {
       "name": "wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors",
-      "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/loras/wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/5df3a4a3ed0628002308022198249dbbbd045d09/split_files/loras/wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors",
       "directory": "loras",
       "repository": "Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
       "used_by": [
@@ -320,11 +365,13 @@
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 1226977424,
+      "sha256": "024f21de095bc8fad9809ded3e9e49a2e170dcf27075da8145ba7d60d8aab7f9"
     },
     {
       "name": "wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors",
-      "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/loras/wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/5df3a4a3ed0628002308022198249dbbbd045d09/split_files/loras/wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors",
       "directory": "loras",
       "repository": "Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
       "used_by": [
@@ -335,43 +382,53 @@
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 1226977424,
+      "sha256": "d176c808d6fc461999b68e321efcb7501b20b8c3797523ed0df14f7d1deff11e"
     },
     {
       "name": "qwen_image_vae.safetensors",
-      "url": "https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI/resolve/main/split_files/vae/qwen_image_vae.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI/resolve/1f12b17be14c89b026c51a91d67c32f84bb047bc/split_files/vae/qwen_image_vae.safetensors",
       "directory": "vae",
       "repository": "Comfy-Org/Qwen-Image_ComfyUI",
       "used_by": [
-        "image_qwen_image_edit_2511.json",
+        "image_qwen_image.json",
         "image_qwen_image_edit_2509_relight.json",
-        "image_qwen_image.json"
+        "image_qwen_image_edit_2511.json",
+        "image_qwen_image_instantx_inpainting_controlnet.json",
+        "image_qwen_image_union_control_lora.json",
+        "template_qwen_multiangle.app.json"
       ],
       "revision": "1f12b17be14c89b026c51a91d67c32f84bb047bc",
       "license": "apache-2.0",
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 253806246,
+      "sha256": "a70580f0213e67967ee9c95f05bb400e8fb08307e017a924bf3441223e023d1f"
     },
     {
       "name": "Qwen-Image-Edit-2511-Lightning-4steps-V1.0-bf16.safetensors",
-      "url": "https://huggingface.co/lightx2v/Qwen-Image-Edit-2511-Lightning/resolve/main/Qwen-Image-Edit-2511-Lightning-4steps-V1.0-bf16.safetensors",
+      "url": "https://huggingface.co/lightx2v/Qwen-Image-Edit-2511-Lightning/resolve/107d238d68b8387e32843d0b4a2e24ceb0d3ad86/Qwen-Image-Edit-2511-Lightning-4steps-V1.0-bf16.safetensors",
       "directory": "loras",
       "repository": "lightx2v/Qwen-Image-Edit-2511-Lightning",
       "used_by": [
-        "image_qwen_image_edit_2511.json"
+        "image_qwen_image_edit_2511.json",
+        "template_qwen_multiangle.app.json"
       ],
       "revision": "107d238d68b8387e32843d0b4a2e24ceb0d3ad86",
       "license": "apache-2.0",
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/lightx2v/Qwen-Image-Edit-2511-Lightning",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 849608296,
+      "sha256": "22226e8d05d354bb356627d428809f5afd7819399b077238a2b70a82883a904f"
     },
     {
       "name": "qwen_image_edit_2511_fp8mixed.safetensors",
-      "url": "https://huggingface.co/Comfy-Org/Qwen-Image-Edit_ComfyUI/resolve/main/split_files/diffusion_models/qwen_image_edit_2511_fp8mixed.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/Qwen-Image-Edit_ComfyUI/resolve/f68ace85e60b4a02a323e394253731947657b7d2/split_files/diffusion_models/qwen_image_edit_2511_fp8mixed.safetensors",
       "directory": "diffusion_models",
       "repository": "Comfy-Org/Qwen-Image-Edit_ComfyUI",
       "used_by": [
@@ -382,27 +439,13 @@
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/Comfy-Org/Qwen-Image-Edit_ComfyUI",
-      "optional_bypassed": false
-    },
-    {
-      "name": "qwen_2.5_vl_7b_fp8_scaled.safetensors",
-      "url": "https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI/resolve/main/split_files/text_encoders/qwen_2.5_vl_7b_fp8_scaled.safetensors",
-      "directory": "text_encoders",
-      "repository": "Comfy-Org/Qwen-Image_ComfyUI",
-      "used_by": [
-        "image_qwen_image_edit_2509_relight.json",
-        "image_qwen_image.json"
-      ],
-      "revision": "1f12b17be14c89b026c51a91d67c32f84bb047bc",
-      "license": "apache-2.0",
-      "license_name": null,
-      "gated": false,
-      "model_card": "https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 20533762817,
+      "sha256": "c9fdc158e46d3b61ef75f21ae866ca2fe808bf4a53643120d1c1e87c19280a4e"
     },
     {
       "name": "qwen_image_edit_2509_fp8_e4m3fn.safetensors",
-      "url": "https://huggingface.co/Comfy-Org/Qwen-Image-Edit_ComfyUI/resolve/main/split_files/diffusion_models/qwen_image_edit_2509_fp8_e4m3fn.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/Qwen-Image-Edit_ComfyUI/resolve/f68ace85e60b4a02a323e394253731947657b7d2/split_files/diffusion_models/qwen_image_edit_2509_fp8_e4m3fn.safetensors",
       "directory": "diffusion_models",
       "repository": "Comfy-Org/Qwen-Image-Edit_ComfyUI",
       "used_by": [
@@ -413,11 +456,13 @@
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/Comfy-Org/Qwen-Image-Edit_ComfyUI",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 20430698424,
+      "sha256": "318568f61951ab9da21100c7b896e3c1da67f0d2efad6421545e022cfaa2b2b4"
     },
     {
       "name": "Qwen-Image-Edit-2509-Lightning-4steps-V1.0-bf16.safetensors",
-      "url": "https://huggingface.co/lightx2v/Qwen-Image-Lightning/resolve/main/Qwen-Image-Edit-2509/Qwen-Image-Edit-2509-Lightning-4steps-V1.0-bf16.safetensors",
+      "url": "https://huggingface.co/lightx2v/Qwen-Image-Lightning/resolve/d468c534b360e0754c6bf9e38ed49e1e09cd2e2a/Qwen-Image-Edit-2509/Qwen-Image-Edit-2509-Lightning-4steps-V1.0-bf16.safetensors",
       "directory": "loras",
       "repository": "lightx2v/Qwen-Image-Lightning",
       "used_by": [
@@ -428,11 +473,13 @@
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/lightx2v/Qwen-Image-Lightning",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 849608296,
+      "sha256": "2a32ce938ec71db2b49a817b4844ae86995569518dea56ee0ddc209cbe8e1377"
     },
     {
       "name": "Qwen-Image-Edit-2509-Relight.safetensors",
-      "url": "https://huggingface.co/Comfy-Org/Qwen-Image-Edit_ComfyUI/resolve/main/split_files/loras/Qwen-Image-Edit-2509-Relight.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/Qwen-Image-Edit_ComfyUI/resolve/f68ace85e60b4a02a323e394253731947657b7d2/split_files/loras/Qwen-Image-Edit-2509-Relight.safetensors",
       "directory": "loras",
       "repository": "Comfy-Org/Qwen-Image-Edit_ComfyUI",
       "used_by": [
@@ -443,11 +490,13 @@
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/Comfy-Org/Qwen-Image-Edit_ComfyUI",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 236117032,
+      "sha256": "2a11c2b74ce0965abf35a8c8db52305072e970a689ca904b5a5b5a94d0aab86c"
     },
     {
       "name": "marigold_v2_normals.safetensors",
-      "url": "https://huggingface.co/Comfy-Org/marigold-v2-0/resolve/main/loras/marigold_v2_normals.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/marigold-v2-0/resolve/c72066eab6d5d3b8d862a29a67b6d8cdc4d63941/loras/marigold_v2_normals.safetensors",
       "directory": "loras",
       "repository": "Comfy-Org/marigold-v2-0",
       "used_by": [
@@ -458,11 +507,13 @@
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/Comfy-Org/marigold-v2-0",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 1703764632,
+      "sha256": "94a96e203f47797b23a21c6fe0bf169db178342698871f6a95d944537a680135"
     },
     {
       "name": "marigold_v2_normals_conditioning.safetensors",
-      "url": "https://huggingface.co/Comfy-Org/marigold-v2-0/resolve/main/embeddings/marigold_v2_normals_conditioning.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/marigold-v2-0/resolve/c72066eab6d5d3b8d862a29a67b6d8cdc4d63941/embeddings/marigold_v2_normals_conditioning.safetensors",
       "directory": "embeddings",
       "repository": "Comfy-Org/marigold-v2-0",
       "used_by": [
@@ -473,11 +524,13 @@
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/Comfy-Org/marigold-v2-0",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 2537592,
+      "sha256": "a0f82526b471482dfb2c2403aa63582f7732241d706f1f5b0daeda88762eeb5f"
     },
     {
       "name": "marigold_v2_normals_vae.safetensors",
-      "url": "https://huggingface.co/Comfy-Org/marigold-v2-0/resolve/main/vae/marigold_v2_normals_vae.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/marigold-v2-0/resolve/c72066eab6d5d3b8d862a29a67b6d8cdc4d63941/vae/marigold_v2_normals_vae.safetensors",
       "directory": "vae",
       "repository": "Comfy-Org/marigold-v2-0",
       "used_by": [
@@ -488,11 +541,13 @@
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/Comfy-Org/marigold-v2-0",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 253806278,
+      "sha256": "66db6213a47b53e8835df48c9977f06cd74c9a973c6f0ac4d65a725de03add71"
     },
     {
       "name": "ae.safetensors",
-      "url": "https://huggingface.co/Comfy-Org/Lumina_Image_2.0_Repackaged/resolve/main/split_files/vae/ae.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/Lumina_Image_2.0_Repackaged/resolve/5b072540ef86570fecb8249c505f23d5bdeb88cd/split_files/vae/ae.safetensors",
       "directory": "vae",
       "repository": "Comfy-Org/Lumina_Image_2.0_Repackaged",
       "used_by": [
@@ -503,11 +558,13 @@
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/Comfy-Org/Lumina_Image_2.0_Repackaged",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 335304388,
+      "sha256": "afc8e28272cd15db3919bacdb6918ce9c1ed22e96cb12c4d5ed0fba823529e38"
     },
     {
       "name": "clip_l.safetensors",
-      "url": "https://huggingface.co/comfyanonymous/flux_text_encoders/resolve/main/clip_l.safetensors",
+      "url": "https://huggingface.co/comfyanonymous/flux_text_encoders/resolve/6af2a98e3f615bdfa612fbd85da93d1ed5f69ef5/clip_l.safetensors",
       "directory": "text_encoders",
       "repository": "comfyanonymous/flux_text_encoders",
       "used_by": [
@@ -518,11 +575,13 @@
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/comfyanonymous/flux_text_encoders",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 246144152,
+      "sha256": "660c6f5b1abae9dc498ac2d21e1347d2abdb0cf6c0c0c8576cd796491d9a6cdd"
     },
     {
       "name": "t5xxl_fp16.safetensors",
-      "url": "https://huggingface.co/comfyanonymous/flux_text_encoders/resolve/main/t5xxl_fp16.safetensors",
+      "url": "https://huggingface.co/comfyanonymous/flux_text_encoders/resolve/6af2a98e3f615bdfa612fbd85da93d1ed5f69ef5/t5xxl_fp16.safetensors",
       "directory": "text_encoders",
       "repository": "comfyanonymous/flux_text_encoders",
       "used_by": [
@@ -533,11 +592,13 @@
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/comfyanonymous/flux_text_encoders",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 9787841024,
+      "sha256": "6e480b09fae049a72d2a8c5fbccb8d3e92febeb233bbe9dfe7256958a9167635"
     },
     {
       "name": "flux1-schnell.safetensors",
-      "url": "https://huggingface.co/Comfy-Org/flux1-schnell/resolve/main/flux1-schnell.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/flux1-schnell/resolve/d31e04067066d92c55ece2b01748dcc337725d7a/flux1-schnell.safetensors",
       "directory": "diffusion_models",
       "repository": "Comfy-Org/flux1-schnell",
       "used_by": [
@@ -548,26 +609,32 @@
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/Comfy-Org/flux1-schnell",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 23782506688,
+      "sha256": "9403429e0052277ac2a87ad800adece5481eecefd9ed334e1f348723621d2a0a"
     },
     {
       "name": "qwen_image_fp8_e4m3fn.safetensors",
-      "url": "https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI/resolve/main/split_files/diffusion_models/qwen_image_fp8_e4m3fn.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI/resolve/1f12b17be14c89b026c51a91d67c32f84bb047bc/split_files/diffusion_models/qwen_image_fp8_e4m3fn.safetensors",
       "directory": "diffusion_models",
       "repository": "Comfy-Org/Qwen-Image_ComfyUI",
       "used_by": [
-        "image_qwen_image.json"
+        "image_qwen_image.json",
+        "image_qwen_image_instantx_inpainting_controlnet.json",
+        "image_qwen_image_union_control_lora.json"
       ],
       "revision": "1f12b17be14c89b026c51a91d67c32f84bb047bc",
       "license": "apache-2.0",
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 20430635136,
+      "sha256": "98763a127701eb6fb59096f7742cb3aa7d64ed510b9f4e882d8351f8176e3ce3"
     },
     {
       "name": "Qwen-Image-Lightning-8steps-V1.0.safetensors",
-      "url": "https://huggingface.co/lightx2v/Qwen-Image-Lightning/resolve/main/Qwen-Image-Lightning-8steps-V1.0.safetensors",
+      "url": "https://huggingface.co/lightx2v/Qwen-Image-Lightning/resolve/d468c534b360e0754c6bf9e38ed49e1e09cd2e2a/Qwen-Image-Lightning-8steps-V1.0.safetensors",
       "directory": "loras",
       "repository": "lightx2v/Qwen-Image-Lightning",
       "used_by": [
@@ -578,11 +645,13 @@
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/lightx2v/Qwen-Image-Lightning",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 1698951104,
+      "sha256": "07b5a999881437f63124979844ba1949ce2438f65b6220628a196a7d30a4fff9"
     },
     {
       "name": "birefnet.safetensors",
-      "url": "https://huggingface.co/Comfy-Org/BiRefNet/resolve/main/background_removal/birefnet.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/BiRefNet/resolve/884af709e9b795d89dafbf97f29c8d6a2386f5c6/background_removal/birefnet.safetensors",
       "directory": "background_removal",
       "repository": "Comfy-Org/BiRefNet",
       "used_by": [
@@ -593,11 +662,13 @@
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/Comfy-Org/BiRefNet",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 444473596,
+      "sha256": "9ab37426bf4de0567af6b5d21b16151357149139362e6e8992021b8ce356a154"
     },
     {
       "name": "wan2.2_ti2v_5B_fp16.safetensors",
-      "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/diffusion_models/wan2.2_ti2v_5B_fp16.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/5df3a4a3ed0628002308022198249dbbbd045d09/split_files/diffusion_models/wan2.2_ti2v_5B_fp16.safetensors",
       "directory": "diffusion_models",
       "repository": "Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
       "used_by": [
@@ -608,14 +679,18 @@
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 9999658848,
+      "sha256": "456f901338bd9eadbded3828b819109a9b68e8a525ca5cf8d0049a69fcfeca1e"
     },
     {
       "name": "wan2.2_vae.safetensors",
-      "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/vae/wan2.2_vae.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/5df3a4a3ed0628002308022198249dbbbd045d09/split_files/vae/wan2.2_vae.safetensors",
       "directory": "vae",
       "repository": "Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
       "used_by": [
+        "video_wan2_2_5B_fun_control.json",
+        "video_wan2_2_5B_fun_inpaint.json",
         "video_wan2_2_5B_ti2v.json"
       ],
       "revision": "5df3a4a3ed0628002308022198249dbbbd045d09",
@@ -623,11 +698,13 @@
       "license_name": null,
       "gated": false,
       "model_card": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 1409400960,
+      "sha256": "e40321bd36b9709991dae2530eb4ac303dd168276980d3e9bc4b6e2b75fed156"
     },
     {
       "name": "film_net_fp16.safetensors",
-      "url": "https://huggingface.co/Comfy-Org/frame_interpolation/resolve/main/frame_interpolation/film_net_fp16.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/frame_interpolation/resolve/aa7009be4d1471ea0bac91d6fe4d7e4b637cbbfc/frame_interpolation/film_net_fp16.safetensors",
       "directory": "frame_interpolation",
       "repository": "Comfy-Org/frame_interpolation",
       "used_by": [
@@ -638,7 +715,268 @@
       "license_name": "mit-and-apache-2.0",
       "gated": false,
       "model_card": "https://huggingface.co/Comfy-Org/frame_interpolation",
-      "optional_bypassed": false
+      "optional_bypassed": false,
+      "bytes": 68882302,
+      "sha256": "f226e51375dc839d4b40e5c3d63da560dd1ea1c962364ec78f5adf2d05db05c0"
+    },
+    {
+      "name": "Qwen-Image-InstantX-ControlNet-Inpainting.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/Qwen-Image-InstantX-ControlNets/resolve/90cf72c3b0e4b11f9a0037727459dbdd03ae029b/split_files/controlnet/Qwen-Image-InstantX-ControlNet-Inpainting.safetensors",
+      "directory": "controlnet",
+      "repository": "Comfy-Org/Qwen-Image-InstantX-ControlNets",
+      "revision": "90cf72c3b0e4b11f9a0037727459dbdd03ae029b",
+      "license": "apache-2.0",
+      "gated": false,
+      "model_card": "https://huggingface.co/Comfy-Org/Qwen-Image-InstantX-ControlNets",
+      "used_by": [
+        "image_qwen_image_instantx_inpainting_controlnet.json"
+      ],
+      "optional_bypassed": false,
+      "bytes": 4234599432,
+      "sha256": "49c01aafe6545c1f6e7627a724c8fb13357fe74efee235622158f0a8f30e5458"
+    },
+    {
+      "name": "Qwen-Image-Lightning-4steps-V1.0.safetensors",
+      "url": "https://huggingface.co/lightx2v/Qwen-Image-Lightning/resolve/d468c534b360e0754c6bf9e38ed49e1e09cd2e2a/Qwen-Image-Lightning-4steps-V1.0.safetensors",
+      "directory": "loras",
+      "repository": "lightx2v/Qwen-Image-Lightning",
+      "revision": "d468c534b360e0754c6bf9e38ed49e1e09cd2e2a",
+      "license": "apache-2.0",
+      "gated": false,
+      "model_card": "https://huggingface.co/lightx2v/Qwen-Image-Lightning",
+      "used_by": [
+        "image_qwen_image_instantx_inpainting_controlnet.json",
+        "image_qwen_image_union_control_lora.json"
+      ],
+      "optional_bypassed": false,
+      "bytes": 1698951104,
+      "sha256": "9526e90d71c4290392feeccf3c2172cb77ab3a489f1faeb956637f97acb4c8b1"
+    },
+    {
+      "name": "qwen_image_union_diffsynth_lora.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/Qwen-Image-DiffSynth-ControlNets/resolve/5ad28a1b22cd0d947b59226c4b569d293eb695ef/split_files/loras/qwen_image_union_diffsynth_lora.safetensors",
+      "directory": "loras",
+      "repository": "Comfy-Org/Qwen-Image-DiffSynth-ControlNets",
+      "revision": "5ad28a1b22cd0d947b59226c4b569d293eb695ef",
+      "license": "apache-2.0",
+      "gated": false,
+      "model_card": "https://huggingface.co/Comfy-Org/Qwen-Image-DiffSynth-ControlNets",
+      "used_by": [
+        "image_qwen_image_union_control_lora.json"
+      ],
+      "optional_bypassed": false,
+      "bytes": 943906720,
+      "sha256": "8683edcfe741277155989d505995314e0191c21b77c67a0dbc2980103bddbdd5"
+    },
+    {
+      "name": "qwen_image_edit_2511_int8_convrot.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/Qwen-Image-Edit_ComfyUI/resolve/f68ace85e60b4a02a323e394253731947657b7d2/split_files/diffusion_models/qwen_image_edit_2511_int8_convrot.safetensors",
+      "directory": "diffusion_models",
+      "repository": "Comfy-Org/Qwen-Image-Edit_ComfyUI",
+      "revision": "f68ace85e60b4a02a323e394253731947657b7d2",
+      "license": "apache-2.0",
+      "gated": false,
+      "model_card": "https://huggingface.co/Comfy-Org/Qwen-Image-Edit_ComfyUI",
+      "used_by": [
+        "template_qwen_multiangle.app.json"
+      ],
+      "optional_bypassed": false,
+      "bytes": 20499083824,
+      "sha256": "11b5af5ac601821d73930c84846c9a158e67177356daf927ce1c8d10f3963829"
+    },
+    {
+      "name": "qwen-image-edit-2511-multiple-angles-lora.safetensors",
+      "url": "https://huggingface.co/fal/Qwen-Image-Edit-2511-Multiple-Angles-LoRA/resolve/e3066224ab74263f4a5b6179cd1a3b0a15577e44/qwen-image-edit-2511-multiple-angles-lora.safetensors",
+      "directory": "loras",
+      "repository": "fal/Qwen-Image-Edit-2511-Multiple-Angles-LoRA",
+      "revision": "e3066224ab74263f4a5b6179cd1a3b0a15577e44",
+      "license": "apache-2.0",
+      "gated": false,
+      "model_card": "https://huggingface.co/fal/Qwen-Image-Edit-2511-Multiple-Angles-LoRA",
+      "used_by": [
+        "template_qwen_multiangle.app.json"
+      ],
+      "optional_bypassed": false,
+      "bytes": 295140688,
+      "sha256": "42426ded4e25fd22879d9e198b857556445ef4ca56e8da3246d0345155bb6765"
+    },
+    {
+      "name": "acestep_v1.5_turbo.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/ace_step_1.5_ComfyUI_files/resolve/371bb1680f8c88d8c1083f6ffb6330d3d55bff76/split_files/diffusion_models/acestep_v1.5_turbo.safetensors",
+      "directory": "diffusion_models",
+      "repository": "Comfy-Org/ace_step_1.5_ComfyUI_files",
+      "revision": "371bb1680f8c88d8c1083f6ffb6330d3d55bff76",
+      "license": "apache-2.0",
+      "gated": false,
+      "model_card": "https://huggingface.co/Comfy-Org/ace_step_1.5_ComfyUI_files",
+      "used_by": [
+        "audio_ace_step_1_5_split.json"
+      ],
+      "optional_bypassed": false,
+      "bytes": 4787825604,
+      "sha256": "3f6e0797fad420a39bd33979eb6e840e30989e34a3794e843d23b60ec6e422d7"
+    },
+    {
+      "name": "qwen_0.6b_ace15.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/ace_step_1.5_ComfyUI_files/resolve/371bb1680f8c88d8c1083f6ffb6330d3d55bff76/split_files/text_encoders/qwen_0.6b_ace15.safetensors",
+      "directory": "text_encoders",
+      "repository": "Comfy-Org/ace_step_1.5_ComfyUI_files",
+      "revision": "371bb1680f8c88d8c1083f6ffb6330d3d55bff76",
+      "license": "apache-2.0",
+      "gated": false,
+      "model_card": "https://huggingface.co/Comfy-Org/ace_step_1.5_ComfyUI_files",
+      "used_by": [
+        "audio_ace_step_1_5_split.json"
+      ],
+      "optional_bypassed": false,
+      "bytes": 1191588248,
+      "sha256": "fd4590c82153b8ddb67e15a2e7aaa8afa8b83a858c8a9b82a4831063156aa7a7"
+    },
+    {
+      "name": "qwen_1.7b_ace15.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/ace_step_1.5_ComfyUI_files/resolve/371bb1680f8c88d8c1083f6ffb6330d3d55bff76/split_files/text_encoders/qwen_1.7b_ace15.safetensors",
+      "directory": "text_encoders",
+      "repository": "Comfy-Org/ace_step_1.5_ComfyUI_files",
+      "revision": "371bb1680f8c88d8c1083f6ffb6330d3d55bff76",
+      "license": "apache-2.0",
+      "gated": false,
+      "model_card": "https://huggingface.co/Comfy-Org/ace_step_1.5_ComfyUI_files",
+      "used_by": [
+        "audio_ace_step_1_5_split.json"
+      ],
+      "optional_bypassed": false,
+      "bytes": 3708523360,
+      "sha256": "ed63e9247d1f55f3ace04fa11e95b085fc82d459c82c5626f0b2e37b91ebd710"
+    },
+    {
+      "name": "ace_1.5_vae.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/ace_step_1.5_ComfyUI_files/resolve/371bb1680f8c88d8c1083f6ffb6330d3d55bff76/split_files/vae/ace_1.5_vae.safetensors",
+      "directory": "vae",
+      "repository": "Comfy-Org/ace_step_1.5_ComfyUI_files",
+      "revision": "371bb1680f8c88d8c1083f6ffb6330d3d55bff76",
+      "license": "apache-2.0",
+      "gated": false,
+      "model_card": "https://huggingface.co/Comfy-Org/ace_step_1.5_ComfyUI_files",
+      "used_by": [
+        "audio_ace_step_1_5_split.json"
+      ],
+      "optional_bypassed": false,
+      "bytes": 337431732,
+      "sha256": "6de92e3a862acd287e08b024ac90f0783a8635451b728721a33ff03565bcb2bb"
+    },
+    {
+      "name": "flux-2-klein-base-4b.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/flux2-klein/resolve/5b3abca5c0dc1ecd4eaf3340868d09063fc1c965/split_files/diffusion_models/flux-2-klein-base-4b.safetensors",
+      "directory": "diffusion_models",
+      "repository": "Comfy-Org/flux2-klein",
+      "revision": "5b3abca5c0dc1ecd4eaf3340868d09063fc1c965",
+      "license": "apache-2.0",
+      "gated": false,
+      "model_card": "https://huggingface.co/Comfy-Org/flux2-klein",
+      "used_by": [
+        "image_flux2_klein_text_to_image.json"
+      ],
+      "optional_bypassed": false,
+      "bytes": 7751105712,
+      "sha256": "9c5fed22b76baea749d88fc2abe3ad53245e7b21a0d353a762665eea00043b92"
+    },
+    {
+      "name": "qwen_3_4b.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/flux2-klein/resolve/5b3abca5c0dc1ecd4eaf3340868d09063fc1c965/split_files/text_encoders/qwen_3_4b.safetensors",
+      "directory": "text_encoders",
+      "repository": "Comfy-Org/flux2-klein",
+      "revision": "5b3abca5c0dc1ecd4eaf3340868d09063fc1c965",
+      "license": "apache-2.0",
+      "gated": false,
+      "model_card": "https://huggingface.co/Comfy-Org/flux2-klein",
+      "used_by": [
+        "image_flux2_klein_text_to_image.json",
+        "image_flux2_klein_image_edit_4b_distilled.json"
+      ],
+      "optional_bypassed": false,
+      "bytes": 8044982048,
+      "sha256": "6c671498573ac2f7a5501502ccce8d2b08ea6ca2f661c458e708f36b36edfc5a"
+    },
+    {
+      "name": "flux2-vae.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/flux2-klein/resolve/5b3abca5c0dc1ecd4eaf3340868d09063fc1c965/split_files/vae/flux2-vae.safetensors",
+      "directory": "vae",
+      "repository": "Comfy-Org/flux2-klein",
+      "revision": "5b3abca5c0dc1ecd4eaf3340868d09063fc1c965",
+      "license": "apache-2.0",
+      "gated": false,
+      "model_card": "https://huggingface.co/Comfy-Org/flux2-klein",
+      "used_by": [
+        "image_flux2_klein_text_to_image.json",
+        "image_flux2_klein_image_edit_4b_distilled.json"
+      ],
+      "optional_bypassed": false,
+      "bytes": 336211292,
+      "sha256": "868fe7b343cc8f3a19dbcfcafbc3d5f888802be3f89bd81b65b3621a066ce8f3"
+    },
+    {
+      "name": "flux-2-klein-4b.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/flux2-klein/resolve/5b3abca5c0dc1ecd4eaf3340868d09063fc1c965/split_files/diffusion_models/flux-2-klein-4b.safetensors",
+      "directory": "diffusion_models",
+      "repository": "Comfy-Org/flux2-klein",
+      "revision": "5b3abca5c0dc1ecd4eaf3340868d09063fc1c965",
+      "license": "apache-2.0",
+      "gated": false,
+      "model_card": "https://huggingface.co/Comfy-Org/flux2-klein",
+      "used_by": [
+        "image_flux2_klein_text_to_image.json"
+      ],
+      "optional_bypassed": false,
+      "bytes": 7751105712,
+      "sha256": "ec3d4e733a771f61c052fb4856c48b336c55eaf2c65487c2a1faeb9bbda7a343"
+    },
+    {
+      "name": "flux-2-klein-4b-fp8.safetensors",
+      "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4b-fp8/resolve/5b4408e59397a4a37ccb46afe426d8ed86379441/flux-2-klein-4b-fp8.safetensors",
+      "directory": "diffusion_models",
+      "repository": "black-forest-labs/FLUX.2-klein-4b-fp8",
+      "revision": "5b4408e59397a4a37ccb46afe426d8ed86379441",
+      "license": "apache-2.0",
+      "gated": false,
+      "model_card": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4b-fp8",
+      "used_by": [
+        "image_flux2_klein_image_edit_4b_distilled.json"
+      ],
+      "optional_bypassed": false,
+      "bytes": 4070624520,
+      "sha256": "97ed34fe0567e436200f2faee3939b88f2b5d99f8af2a4dc16532c4245c0ccb6"
+    },
+    {
+      "name": "wan2.2_fun_control_5B_bf16.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/5df3a4a3ed0628002308022198249dbbbd045d09/split_files/diffusion_models/wan2.2_fun_control_5B_bf16.safetensors",
+      "directory": "diffusion_models",
+      "repository": "Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+      "revision": "5df3a4a3ed0628002308022198249dbbbd045d09",
+      "license": "apache-2.0",
+      "gated": false,
+      "model_card": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+      "used_by": [
+        "video_wan2_2_5B_fun_control.json"
+      ],
+      "optional_bypassed": false,
+      "bytes": 10003303280,
+      "sha256": "ace4718a7c87ee3e5606a68ab79142c4395e81aece76b8120bc886f0fbbe1d16"
+    },
+    {
+      "name": "wan2.2_fun_inpaint_5B_bf16.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/5df3a4a3ed0628002308022198249dbbbd045d09/split_files/diffusion_models/wan2.2_fun_inpaint_5B_bf16.safetensors",
+      "directory": "diffusion_models",
+      "repository": "Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+      "revision": "5df3a4a3ed0628002308022198249dbbbd045d09",
+      "license": "apache-2.0",
+      "gated": false,
+      "model_card": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+      "used_by": [
+        "video_wan2_2_5B_fun_inpaint.json"
+      ],
+      "optional_bypassed": false,
+      "bytes": 10000937656,
+      "sha256": "680a45b769e2e6ed0ef3710a32ad824baa85d546e534b6f49adcd2b32d42d29a"
     }
   ],
   "notebook_models": {
@@ -664,14 +1002,38 @@
       "revision": "5426e4f0f36572d16453bbda7a8389317b1bef99",
       "license": "apache-2.0",
       "gated": false,
-      "model_card": "https://huggingface.co/Depth-Anything/Depth-Anything-V2-Small-hf"
+      "model_card": "https://huggingface.co/Depth-Anything/Depth-Anything-V2-Small-hf",
+      "role": "Upstream Small model provenance; Notebook 11 executes the pinned onnx-community conversion."
     },
     "u2netp.onnx": {
       "url": "https://github.com/danielgatis/rembg/releases/download/v0.0.0/u2netp.onnx",
       "published_md5": "8e83ca70e441ab06c318d82300c84806",
       "model_card": "https://github.com/xuebinqin/U-2-Net",
-      "provenance": "U2-NetP converted to ONNX by rembg; Apache-2.0 upstream project, MIT rembg wrapper. Exact weight notice is not independently audited."
+      "provenance": "U2-NetP converted to ONNX by rembg; Apache-2.0 upstream project, MIT rembg wrapper. Exact weight notice is not independently audited.",
+      "sha256": "309c8469258dda742793dce0ebea8e6dd393174f89934733ecc8b14c76f4ddd8",
+      "bytes": 4574861
+    },
+    "Systran/faster-whisper-tiny.en": {
+      "revision": "0d3d19a32d3338f10357c0889762bd8d64bbdeba",
+      "license": "mit",
+      "gated": false,
+      "model_card": "https://huggingface.co/Systran/faster-whisper-tiny.en"
+    },
+    "onnx-community/depth-anything-v2-small": {
+      "revision": "4472b7362082ad9968fee890ca0f1e5aca36b93d",
+      "license": "apache-2.0",
+      "gated": false,
+      "sha256": "afb6a5c28f3b6bf1618c6e43f02073ef9dfdc70e937502d51603e57b0a1df10c",
+      "model_card": "https://huggingface.co/onnx-community/depth-anything-v2-small"
+    },
+    "othytenk/realesrgan-x4plus": {
+      "revision": "b20f3321199c8f4fd0a681642adcd3af86609c05",
+      "license": "bsd-3-clause",
+      "gated": false,
+      "sha256": "ec90f9f71386729be0d7ffb324ac4c61a55f3539c8e7ff42ab57984952005ce9",
+      "model_card": "https://huggingface.co/othytenk/realesrgan-x4plus"
     }
   },
-  "expanded_date": "2026-12-03"
+  "expanded_date": "2026-12-03",
+  "elite_expansion_date_pacific": "2026-12-02"
 }
